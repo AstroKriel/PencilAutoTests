@@ -51,6 +51,7 @@ _BASE_PENCIL_AUTO_TEST_OPTIONS = [
     "--auto-clean",
     "--bisect",
     "--local-lock",
+    "--time-limit=30m",  # per sample, for starting, running, and checking the results; compiling has no limit
 ]
 
 

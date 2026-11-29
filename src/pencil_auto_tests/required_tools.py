@@ -44,6 +44,10 @@ REQUIRED_TOOLS = (
         name="git",
         reason="publishes the summaries and the test report to this repository on GitHub",
     ),
+    RequiredTool(
+        name="killall",
+        reason="the hourly cron line of `schedule` kills test processes left hanging with it",
+    ),
 )
 
 

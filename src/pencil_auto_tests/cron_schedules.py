@@ -5,6 +5,7 @@
 ##
 
 ## stdlib
+import getpass
 import tempfile
 from pathlib import Path
 
@@ -17,10 +18,12 @@ from pencil_auto_tests import system_layouts
 ##
 ## === CRON LINES
 ## every line of a system ends in the shell comment `# pencil_auto_tests:<system-name>`, so scheduling again replaces
-## those lines and leaves every other line alone.
+## those lines and leaves every other line alone. the reaper kills every process of the account older than
+## `_RUN_TIME_LIMIT`, so the account must run nothing else; the limit only has to stay below the 24 hours between runs.
 ##
 
 INSTALLED_TOOL_PATH = system_layouts.PENCIL_AUTO_TESTS_DIR / ".venv" / "bin" / "pencil_auto_tests"
+_RUN_TIME_LIMIT = "20h"
 
 
 def _get_system_marker(
@@ -41,15 +44,15 @@ def get_cron_lines(
     *,
     system_layout: system_layouts.SystemLayout,
 ) -> list[str]:
-    """Run the tests nightly at 02:30, and every hour kill any test process older than three hours."""
+    """Run the tests nightly at 02:30, and every hour kill any process of the account older than `_RUN_TIME_LIMIT`."""
     system_marker = _get_system_marker(system_layout=system_layout)
     cron_log_path = get_cron_log_path(system_layout=system_layout)
-    test_reaper_path = system_layout.pencil_code_dir / "utils" / "cronjobs" / "test-reaper.sh"
+    account_name = getpass.getuser()
     run_line = (
         f"30 2 * * * {INSTALLED_TOOL_PATH} run --system-name {system_layout.system_name}"
         f" >> {cron_log_path} 2>&1 {system_marker}"
     )
-    reaper_line = f"15 * * * * {test_reaper_path} {system_marker}"
+    reaper_line = f"15 * * * * killall -9 -q --older-than {_RUN_TIME_LIMIT} -u {account_name} {system_marker}"
     return [run_line, reaper_line]
 
 

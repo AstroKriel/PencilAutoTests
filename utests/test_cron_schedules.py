@@ -5,6 +5,7 @@
 ##
 
 ## stdlib
+import getpass
 from pathlib import Path
 
 ## third-party
@@ -82,7 +83,7 @@ class TestGetCronLines:
             f"30 2 * * * {cron_schedules.INSTALLED_TOOL_PATH} run --system-name some-system",
         )
         assert ">> /data/pencil/test-logs/cron-some-system.log 2>&1" in run_line
-        assert reaper_line.startswith("15 * * * * /data/pencil/some-system/utils/cronjobs/test-reaper.sh")
+        assert reaper_line.startswith(f"15 * * * * killall -9 -q --older-than 20h -u {getpass.getuser()} ")
         for cron_line in (run_line, reaper_line):
             assert cron_line.endswith("# pencil_auto_tests:some-system")
 

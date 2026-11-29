@@ -82,7 +82,7 @@ The reason is in the full test report, with the build, start, and run logs of ea
 
    It checks the host key of GitHub against the published fingerprint, then sets a git identity naming the account and machine, and makes this clone push over SSH with only the deploy key.
 
-6. Schedule it. This adds two lines to the `crontab` of the account: one runs the tests nightly at 02:30 with the installed command, so a nightly run never resolves or downloads anything; the other kills test processes older than three hours. Each line ends in `# pencil_auto_tests:<system-name>`, so scheduling again replaces them and leaves other lines alone:
+6. Schedule it. This adds two lines to the `crontab` of the account: one runs the tests nightly at 02:30 with the installed command, so a nightly run never resolves or downloads anything; the other kills every process of the account older than 20 hours, so a hung run cannot block the next night. That is why the account must run nothing else. Each sample also has a limit of 30 minutes for starting, running, and checking its results. Each cron line ends in `# pencil_auto_tests:<system-name>`, so scheduling again replaces them and leaves other lines alone:
 
    ```bash
    uv run pencil_auto_tests schedule --system-name <system-name>
