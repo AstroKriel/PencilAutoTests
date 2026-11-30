@@ -17,8 +17,8 @@ helical-MHDturb                                    ok
 1d-tests/Schwinger-MHD                             ok
 1d-tests/H2_flamespeed                             ok
 1d-tests/horndeski_choiceIII                       ok
-1d-tests/rel-shock                                 ok
-1d-tests/KT                                        ok
+1d-tests/rel-shock                                 failed validating results
+1d-tests/KT                                        failed validating results
 1d-tests/inflationary-B-genesis                    ok
 1d-tests/axionU1back                               ok
 1d-tests/sine-Gordon                               ok
