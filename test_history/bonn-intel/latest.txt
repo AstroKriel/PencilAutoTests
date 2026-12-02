@@ -6,7 +6,7 @@ backwards-compatible                               ok
 2d-tests/shearwave-dust-par                        ok
 dust-vortex                                        ok
 damped_alfven_waves                                ok
-corona                                             failed running
+corona                                             ok
 helical-MHDturb                                    ok
 0d-tests/particles-breakup                         ok
 0d-tests/reheating                                 ok
@@ -17,12 +17,12 @@ helical-MHDturb                                    ok
 1d-tests/Schwinger-MHD                             ok
 1d-tests/H2_flamespeed                             ok
 1d-tests/horndeski_choiceIII                       ok
-1d-tests/rel-shock                                 failed validating results
-1d-tests/KT                                        failed validating results
+1d-tests/rel-shock                                 ok
+1d-tests/KT                                        ok
 1d-tests/inflationary-B-genesis                    ok
 1d-tests/axionU1back                               ok
 1d-tests/sine-Gordon                               ok
-1d-tests/sine-Gordon_doublet                       failed running
+1d-tests/sine-Gordon_doublet                       ok
 chiral-diffusion                                   ok
 cosmicray                                          ok
 1d-tests/sod_10                                    ok
@@ -78,7 +78,7 @@ convective-overstability-particles                 ok
 streaming-instability-sink                         ok
 1d-tests/hyperdiffusion                            ok
 2d-tests/eccentricity-decay                        failed validating results
-interstellar                                       failed validating results
+interstellar                                       ok
 supernova-driven-turbulence/1Dhd_init_equidistant  ok
 backreact_infl                                     failed validating results
 backreact_infl2                                    failed validating results
