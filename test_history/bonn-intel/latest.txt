@@ -27,12 +27,12 @@ chiral-diffusion                                   ok
 cosmicray                                          ok
 1d-tests/sod_10                                    ok
 1d-tests/ambipolar_diffusion                       ok
-GravitationalWaves                                 failed validating results
+GravitationalWaves                                 ok
 polymer/forced_3dturbulence                        ok
 testfield_z                                        ok
 random_uu_particles                                ok
 1d-tests/solar-atmosphere-temperature              ok
-kin-dynamo                                         failed running
+kin-dynamo                                         ok
 meissner                                           ok
 conv-slab-noequi                                   ok
 2d-tests/selfgravitating-shearwave                 ok
