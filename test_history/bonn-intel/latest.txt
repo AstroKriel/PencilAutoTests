@@ -78,9 +78,9 @@ convective-overstability-particles                 ok
 streaming-instability-sink                         ok
 1d-tests/hyperdiffusion                            ok
 2d-tests/eccentricity-decay                        failed validating results
-interstellar                                       ok
+interstellar                                       failed compiling
 supernova-driven-turbulence/1Dhd_init_equidistant  ok
-backreact_infl                                     failed validating results
+backreact_infl                                     ok
 backreact_infl2                                    failed validating results
 Schwinger                                          ok
 Schwinger2                                         ok
@@ -130,7 +130,7 @@ falling_thermal                                    failed validating results
 fcont_TG                                           ok
 helical-MHDturb_HDF5                               ok
 helical-MHDturb-noncube                            ok
-supernova-driven-turbulence/cosmic_ray_ism         ok
+supernova-driven-turbulence/cosmic_ray_ism         failed compiling
 output_times                                       ok
 power_xy/complex                                   ok
 power_xy/complex_iodist                            ok
