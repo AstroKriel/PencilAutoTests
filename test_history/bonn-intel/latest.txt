@@ -77,7 +77,7 @@ sink-particles                                     ok
 convective-overstability-particles                 ok
 streaming-instability-sink                         ok
 1d-tests/hyperdiffusion                            ok
-2d-tests/eccentricity-decay                        failed validating results
+2d-tests/eccentricity-decay                        ok
 interstellar                                       ok
 supernova-driven-turbulence/1Dhd_init_equidistant  ok
 backreact_infl                                     ok
@@ -126,7 +126,7 @@ interlocked-fluxrings                              ok
 conv-slab-flat                                     ok
 coronae_heatflux_boris                             ok
 decay-reconnection                                 ok
-falling_thermal                                    failed validating results
+falling_thermal                                    ok
 fcont_TG                                           ok
 helical-MHDturb_HDF5                               ok
 helical-MHDturb-noncube                            ok
@@ -155,4 +155,4 @@ preheating-gr                                      ok
 cartesian-convection-entropy-rain                  ok
 1d-tests/read_ell_from_table_corrected             ok
 0d-tests/coala                                     failed compiling
-1d-tests/gw_induced_mhd_waves                      failed validating results
+1d-tests/gw_induced_mhd_waves                      ok
