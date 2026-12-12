@@ -154,5 +154,5 @@ star-in-a-box-giant-Kprof                          ok
 preheating-gr                                      ok
 cartesian-convection-entropy-rain                  ok
 1d-tests/read_ell_from_table_corrected             ok
-0d-tests/coala                                     failed compiling
+0d-tests/coala                                     ok
 1d-tests/gw_induced_mhd_waves                      ok
