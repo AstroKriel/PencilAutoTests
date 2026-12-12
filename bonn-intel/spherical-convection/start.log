@@ -1,0 +1,91 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) no cvsid is given i
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ nxgrid, nygrid, nzgrid=          32          64          32
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490770181103     
+ units_eos: unit_temperature=  4.810888086065704E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.00000000000000     
+  0.405465208108169        1.00000000000000       0.600000024000001     
+  0.399999975999999     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ initialize_gravity: kepler x-grav, gravx, sphere_rad=   3.00000000000000     
+  0.000000000000000E+000
+ initialize_gravity: no y-gravity
+ initialize_gravity: no z-gravity
+ diffusion: nothing (i.e. no mass diffusion)
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and ss
+WARNING: 
+ initialize_energy: setting hcondxbot, hcondxtop, and FbotKbot is not implemente
+ d for iheatcond\=K-const!
+ initialize_energy: nheatc_max,iheatcond=           4 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ heat conduction: nothing
+ init_uu: nothing
+ init_uu: Adding random uu fluctuations.
+ init_lnrho: nothing
+ init_lnrho: cs2bot,cs2top=   1.00000000000000        1.00000000000000     
+ init_energy: nothing
+ 
+ initial_condition: Fbottom    =  2.531612274895985E-005
+ initial_condition: SigmaSBt   =  0.189070220542820     
+ initial_condition: cs2bot     =  0.917142820457143     
+ initial_condition: cs2top     =  5.999999760000002E-002
+ initial_condition: fluxratio  =   637444.802513988     
+ initial_condition: Omsim      =  0.645200160692011     
+ initial_condition: chiSGS_top =  4.876796377112710E-005
+ initial_condition: gratio     =  2.247702847689661E-020
+ initial_condition: rratio     =   700000000.000000     
+ initial_condition: volume     =  0.664566757871423     
+ initial_condition: total_mass =  0.208862149974841     
+ initial_condition: number of density scale heights =   4.09037843714773     
+ initial_condition: hcond0_kramers =  5.200417563909351E-007
+ initial_condition: Kelvin-Helmholtz time in PC units =   2009.77697519164     
+ initial_condition: Kelvin-Helmholtz time in years =   15.2290201832679     
+ 
+ initial_condition: Temperature at the surface (of domain)     =
+   145887.850467290      K
+ initial_condition: Temperature at the bottom                  =
+   2230000.00000000      K
+ initial_condition: Density stratification in convection zone  =
+   59.7625037767218     
+ initial_condition: Turbulent heat conductivity at the surface =
+   100000000.000000      m^2/s
+ 
+WARNING:  bc_ss_flux_x: FbotKbot may not be correctly set. Please check!
+ bc_ss_flux_x: FbotKbot=  0.000000000000000E+000
+ Maximum used memory per cpu [MBytes] =    50.219
+ Maximum used memory [MBytes] =      192.352
+ 
+ 
+ start.x has completed successfully
+ 
+real 0.30
+user 0.07
+sys 0.07

@@ -1,0 +1,118 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$               
+SVN: -------            v.         (                   ) $Id$               
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 2-D run
+ nxgrid, nygrid, nzgrid=          64           1          64
+ Lx, Ly, Lz=   4.000000      0.0000000E+00   3.200000    
+       Vbox=   12.80000    
+ rsnap: read snapshot var.dat in   0.000000000000000E+000  seconds
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490780830383     
+ units_eos: unit_temperature=  4.810888023569481E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.000000     -0.6931485    
+  0.5773500      2.9540619E-02  0.4000000    
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ initialize_gravity: no x-gravity
+ initialize_gravity: no y-gravity
+ initialize_gravity: constant gravz=  -1.000000    
+ diffusion: nothing (i.e. no mass diffusion)
+ Note: rho_const or lnrho_const are not used
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and ss
+ initialize_energy: hcond0 given by mixinglength_flux=  4.0000011E-03
+  9.9999998E-03
+ initialize_energy: cs2top,cs2cool,cs2cool2=  0.3333330      0.0000000E+00
+  0.0000000E+00
+ initialize_energy: now set cs2cool=cs2top
+ initialize_energy: nheatc_max,iheatcond=           4 
+ K-profile                               
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ heat conduction: K-profile
+ cooling_profile,z2,wcool,cs2cool=cubic_step                              
+   1.000000      0.1000000      0.3333330    
+ viscous force: nu*(del2u+graddivu/3+2S.glnrho)
+ pencil_consistency_check: checking pencil case
+ pencil_consistency_check: checking requested pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: results are independent of pencil initialization
+ pencil_consistency_check: checking diagnostics pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: set lpencil_check_diagnos_opti=T in run.in to report
+ pencil_consistency_check: optimisation possibilities for diagnostics pencils
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: diagnostics are independent of pencil initialization
+ pencil_consistency_check: all tests passed
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ calc_pencils_hydro: max(advec_uu) =  1.2806275E-02
+ calc_pencils_energy: max(advec_cs2) =   1321.817    
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       p>, y: <       p>,  z: <       s>
+Bcs for         uy,  x: <       p>, y: <       p>,  z: <       s>
+Bcs for         uz,  x: <       p>, y: <       p>,  z: <       a>
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <       p>, y: <       p>,  z: <      a2>
+ dlnrho_dt: max(diffus_diffrho ) =  0.0000000E+00
+ dlnrho_dt: max(diffus_diffrho3) =  0.0000000E+00
+ denergy_dt: SOLVE denergy_dt
+Bcs for         ss,  x: <       p>, y: <       p>,  z: <   c1:cT>
+ denergy_dt: lnTT,cs2,cp1=   1.125153       2.053794       1.000000    
+ calc_heatcond_arrays: hcond0=  4.0000011E-03
+ calc_heatcond_arrays: lgravz= T
+ calc_heatcond: lhcond_global= F
+ calc_heatcond_arrays: Fbot,Ftop=  9.9999998E-03  0.0000000E+00
+ calc_heatcond: added thdiff
+ calc_heat_cool: lgravz, lgravr, lgravx, lspherical_coords= T F F F
+ cooling_profile,z2,wcool,cs2cool=cubic_step                              
+   1.000000      0.1000000      0.3333330    
+ 
+ ---it------t-------dt------urms----rhom----ssm----dtc---dtnu-dtchi-
+      0    0.00 6.841E-03  0.0005  1.8457 -0.1250 0.995 0.088 0.418
+     10    0.07 6.842E-03  0.0038  1.8457 -0.1278 0.995 0.088 0.419
+     20    0.14 6.843E-03  0.0069  1.8457 -0.1286 0.995 0.088 0.419
+     30    0.21 6.844E-03  0.0084  1.8457 -0.1289 0.995 0.088 0.419
+     40    0.27 6.844E-03  0.0094  1.8456 -0.1291 0.995 0.088 0.419
+ 
+ Simulation finished after           41  time-steps
+ 
+ Writing final snapshot at time t =  0.280559273669496     
+ 
+ Wall clock time [hours] =  2.604E-05 (+/-  2.7778E-08)
+ Wall clock time/timestep/meshpoint [microsec] = 0.558    
+ Wall clock time/timestep/meshpoint [microsec] = 0.5582483    
+ Wall clock time/timestep/local meshpoint [microsec] = 0.5582483    
+ Rhs wall clock time/timestep/local meshpoint [microsec] = 0.3256449    
+ Maximum used memory per cpu [MBytes] =    14.633
+ Maximum used memory [MBytes] =       14.633
+ 
+real 0.09
+user 0.08
+sys 0.00

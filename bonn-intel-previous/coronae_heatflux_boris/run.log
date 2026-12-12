@@ -1,0 +1,137 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: start.in,v         v. 1.1     (2018/06/17 13:33:10) joern
+SVN: run.in,v           v. 1.1     (2018/06/17 13:33:10) joern
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 3-D run
+ nxgrid, nygrid, nzgrid=          64          64          64
+ Lx, Ly, Lz=   50000.0000000000        50000.0000000000     
+   50000.0000000000     
+       Vbox=   125000000000000.     
+ rsnap: read snapshot var.dat in   3.219150938093662E-003  seconds
+ setup_slices: slice_position = m
+ setup_slices: ix_loc,iz2_loc, (video files) = 35 4                             
+                                                
+ units_general: unit_velocity=   1000.00000000000     
+ units_general: unit_density=  1.000000000000000E-004
+ units_general: unit_length=  1000.000000000000     
+ units_general: unit_magnetic=   3.54490770181103     
+ units_eos: unit_temperature=   10000.0000000000     
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   311.636907372676     
+ -0.504546086985653        11.2000000000000        150.603263999999     
+   83.1447268870299     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ -------------------------------------------------------------
+ Parameters to be set in run.in:
+ 
+Kpara=  2.00E-05
+Kperp=  2.76E-03
+eta <=  1.00E+01
+hcond_grad=  5.00E+12
+Assume Umax=150 km/s and R=1 => diff=  1.19E+05
+nu_spitzer=  2.21E-09
+ -------------------------------------------------------------
+ initialize_gravity: no x-gravity
+ initialize_gravity: no y-gravity
+ initialize_gravity: constant gravz= -0.274000000000000     
+ diffusion: div(D*grad(rho))
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and lnTT
+ initialize_energy: heat conduction: constant chi.
+ resistivity: z-dependent
+ initialize_shock: prenormalised shock_factor sum=   1.00000000000000     
+ viscous force: nu*(del2u+graddivu/3+2S.glnrho)
+ viscous force: nu_shock*(XXXXXXXXXXX)
+Kspitzer_para=  2.00E-05
+ | solar_corona: settings for granules
+ -----------------------------------
+ | radius [Mm]:   2.34375000000000     
+ | lifetime [min]   5.00000000000000     
+ -----------------------------------
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ No lists found, creating points for level:           1
+ No lists found, creating points for level:           2
+ No lists found, creating points for level:           3
+ calc_pencils_hydro: max(advec_uu) =  0.000000000000000E+000
+ calc_pencils_energy: max(advec_cs2) =  9.020054631988928E-004
+ calc_pencils_magnetic_fres: iresistivity=
+ zdep                                    
+                                         
+                                         
+                                         
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       p>, y: <       p>,  z: <     s:a>
+Bcs for         uy,  x: <       p>, y: <       p>,  z: <     s:a>
+Bcs for         uz,  x: <       p>, y: <       p>,  z: <   div:a>
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <       p>, y: <       p>,  z: <    fg:s>
+ dlnrho_dt: diffrho=   250.000000000000     
+ dlnrho_dt: max(diffus_diffrho ) =  1.216100000000000E-003
+ dlnrho_dt: max(diffus_diffrho3) =  0.000000000000000E+000
+ SOLVE dlnTT_dt
+ denergy_dt: lnTT,cs2= -0.113696444906654        185.429952964167     
+Bcs for       lnTT,  x: <       p>, y: <       p>,  z: <    fg:s>
+ denergy_dt: cs20=   185.429952964167     
+WARNING:  calc_heat_cool_RTV: cool acts everywhere!
+ denergy_dt: max(diffus_chi ) =  0.202683333333334     
+ denergy_dt: max(diffus_chi3) =  0.000000000000000E+000
+ daa_dt: SOLVE
+Bcs for         Ax,  x: <       p>, y: <       p>,  z: <     pfe>
+Bcs for         Ay,  x: <       p>, y: <       p>,  z: <     nil>
+Bcs for         Az,  x: <       p>, y: <       p>,  z: <     nil>
+ daa_dt: max(diffus_eta)  =  9.728800000000001E-002
+ daa_dt: max(diffus_eta2) =  0.000000000000000E+000
+ daa_dt: max(diffus_eta3) =  0.000000000000000E+000
+ dheatflux_dt: SOLVE dheatflux_dt
+Bcs for  heatfluxx,  x: <       p>, y: <       p>,  z: <       a>
+Bcs for  heatfluxy,  x: <       p>, y: <       p>,  z: <       a>
+Bcs for  heatfluxz,  x: <       p>, y: <       p>,  z: <       a>
+ dspecial_dt: SOLVE dspecial_dt
+WARNING: 
+ assign_slices_f_scal: output may be at the wrong timestep; replace by assign_sl
+ ices_before_ts (to be used in get_fslices_*) or assign_slices_after_ts (to be u
+ sed in get_slices_*) to silence this warning!
+ 
+ ---it---------t----------dt-------dtb------dteta------dtnu-----dtrad-----dtchi2--dtspitzer----dtu-------dtc-------urms-----urmsz------umax-----TTmax-----gTmax-----rhomin--rhomzmask-meshRemax---Mamax-----vAmax------j2m-------jm2-------brms-----brmsz-----dtchi------qmax------qrms------dtq-------dtq2----qsatmin---qsatrms---tauqmax--
+       1   4.6684E-02  4.67E-02  6.36E-01  1.82E-02  7.86E-01  8.99E-02  1.86E-02  2.38E+00  1.17E-03  1.65E-02  4.53E-01  4.53E-01  1.58E+01  1.00E+02  2.44E-02  4.08E-09  4.98E-02  2.27E-01  1.40E+00  1.69E+04  9.02E-02  1.29E+02  4.32E-03  4.32E-03  3.78E-02  9.51E+05  9.37E+04  3.10E-01  1.00E+00  9.71E-01  9.99E-01  1.00E+03
+       2   9.3369E-02  4.67E-02  6.36E-01  1.82E-02  7.80E-01  8.05E-02  2.15E-02  2.38E+00  1.17E-03  1.65E-02  4.56E-01  4.56E-01  1.58E+01  1.00E+02  2.45E-02  4.09E-09  4.98E-02  1.78E-01  1.40E+00  1.69E+04  9.02E-02  1.29E+02  4.32E-03  4.32E-03  3.78E-02  1.27E+06  1.34E+05  3.10E-01  1.00E+00  9.71E-01  9.99E-01  1.00E+03
+       3   1.4005E-01  4.67E-02  6.36E-01  1.82E-02  7.75E-01  7.20E-02  2.41E-02  2.37E+00  1.17E-03  1.65E-02  4.60E-01  4.60E-01  1.58E+01  1.00E+02  2.46E-02  4.09E-09  4.98E-02  1.48E-01  1.40E+00  1.69E+04  9.02E-02  1.29E+02  4.32E-03  4.32E-03  3.78E-02  1.36E+06  1.53E+05  3.10E-01  1.00E+00  9.71E-01  9.99E-01  1.00E+03
+       4   1.8674E-01  4.67E-02  6.36E-01  1.82E-02  7.70E-01  5.87E-02  2.62E-02  2.37E+00  1.17E-03  1.65E-02  4.64E-01  4.64E-01  1.58E+01  1.00E+02  2.47E-02  4.09E-09  4.98E-02  1.30E-01  1.40E+00  1.68E+04  9.02E-02  1.29E+02  4.32E-03  4.32E-03  3.78E-02  1.39E+06  1.62E+05  3.10E-01  1.00E+00  9.71E-01  9.99E-01  1.00E+03
+ 
+ Simulation finished after            5  time-steps
+ 
+ Writing final snapshot at time t =  0.233425422701851     
+ 
+ Wall clock time [hours] =  2.300E-04 (+/-  8.9722E-14)
+ Wall clock time/timestep/meshpoint [microsec] =  2.53    
+ Wall clock time/timestep/meshpoint [microsec] = 0.6317983    
+ Wall clock time/timestep/local meshpoint [microsec] =  2.527193    
+ Rhs wall clock time/timestep/local meshpoint [microsec] =  1.585122    
+ Maximum used memory per cpu [MBytes] =    91.246
+ Maximum used memory [MBytes] =      351.391
+ 
+real 1.13
+user 3.29
+sys 0.18

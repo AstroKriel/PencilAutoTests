@@ -1,0 +1,1531 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="en">
+<head>
+        <meta name="language" content="en">
+        <meta http-equiv="content-type" content="text/html; charset=UTF-8" >
+        <title>bonn-intel - Pencil Code auto-test</title>
+        <style>
+            #flex {
+                display: flex;
+                flex-direction: column;
+            }
+            #div_summary {
+                order: 1;
+            }
+
+            #div_details {
+                order: 2;
+            }
+
+            #div_footer {
+                order: 3;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1rem;
+            }
+        </style>
+</head>
+<body>
+
+<p>Fri Dec 11 02:30:04 2026</p>
+<pre>bin/pencil-test --use-pc_auto-test --auto-test-options='--level=0-3,--config-files=Intel_MPI-mpiifx,--auto-clean,--bisect,--local-lock,--time-limit=30m' --nice=15 --short --local --html --log-dir=/export/data1/pencil/test-logs/bonn-intel --previous-dir=/export/data1/pencil/test-logs/bonn-intel-previous --pencil-home=/export/data1/pencil/bonn-intel</pre>
+<div id="flex">
+<div id="div_details">
+<h1>Details</h1><h2>Aibn238:</h2>
+
+<pre>
+
+</pre>
+<a id="no-modules"></a>
+<pre>bonn-intel/samples/no-modules: (1/158)
+    Compiling..            [double]           ok        00:54   [<a href="no-modules/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="no-modules/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="no-modules/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        00:54 = 00:54 + 00:00
+
+</pre>
+<a id="most-modules"></a>
+<pre>bonn-intel/samples/most-modules: (2/158)
+    Compiling..                               ok        02:05   [<a href="most-modules/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="most-modules/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="most-modules/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:08 = 02:05 + 00:02
+
+</pre>
+<a id="backwards-compatible"></a>
+<pre>bonn-intel/samples/backwards-compatible: (3/158)
+    Compiling..                               ok        02:05   [<a href="backwards-compatible/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="backwards-compatible/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="backwards-compatible/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:05 = 02:05 + 00:00
+
+</pre>
+<a id="1d-tests/implicit_diffusion"></a>
+<pre>bonn-intel/samples/1d-tests/implicit_diffusion: (4/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/implicit_diffusion/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/implicit_diffusion/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/implicit_diffusion/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        00:59 = 00:59 + 00:00
+
+</pre>
+<a id="2d-tests/chemistry_GrayScott"></a>
+<pre>bonn-intel/samples/2d-tests/chemistry_GrayScott: (5/158)
+    Compiling..                               ok        00:56   [<a href="2d-tests/chemistry_GrayScott/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/chemistry_GrayScott/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/chemistry_GrayScott/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        00:58 = 00:56 + 00:01
+
+</pre>
+<a id="2d-tests/shearwave-dust-par"></a>
+<pre>bonn-intel/samples/2d-tests/shearwave-dust-par: (6/158)
+    Compiling..                               ok        02:25   [<a href="2d-tests/shearwave-dust-par/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/shearwave-dust-par/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/shearwave-dust-par/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:26 = 02:25 + 00:01
+
+</pre>
+<a id="dust-vortex"></a>
+<pre>bonn-intel/samples/dust-vortex: (7/158)
+    Compiling..                               ok        01:17   [<a href="dust-vortex/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="dust-vortex/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="dust-vortex/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:18 = 01:17 + 00:00
+
+</pre>
+<a id="damped_alfven_waves"></a>
+<pre>bonn-intel/samples/damped_alfven_waves: (8/158)
+    Compiling..                               ok        02:54   [<a href="damped_alfven_waves/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="damped_alfven_waves/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="damped_alfven_waves/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:58 = 02:54 + 00:04
+
+</pre>
+<a id="corona"></a>
+<pre>bonn-intel/samples/corona: (9/158)
+    Compiling..                               ok        02:06   [<a href="corona/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="corona/start.log">log</a>]
+    Running..                                 ok        00:05   [<a href="corona/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:12 = 02:06 + 00:05
+
+</pre>
+<a id="helical-MHDturb"></a>
+<pre>bonn-intel/samples/helical-MHDturb: (10/158)
+    Compiling..                               ok        02:03   [<a href="helical-MHDturb/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="helical-MHDturb/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="helical-MHDturb/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:05 = 02:03 + 00:01
+
+</pre>
+<a id="0d-tests/particles-breakup"></a>
+<pre>bonn-intel/samples/0d-tests/particles-breakup: (11/158)
+    Compiling..                               ok        01:09   [<a href="0d-tests/particles-breakup/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/particles-breakup/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="0d-tests/particles-breakup/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:09 = 01:09 + 00:00
+
+</pre>
+<a id="0d-tests/reheating"></a>
+<pre>bonn-intel/samples/0d-tests/reheating: (12/158)
+    Compiling..                               ok        01:08   [<a href="0d-tests/reheating/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/reheating/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="0d-tests/reheating/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:09 = 01:08 + 00:00
+
+</pre>
+<a id="0d-tests/heating_ionize"></a>
+<pre>bonn-intel/samples/0d-tests/heating_ionize: (13/158)
+    Compiling..            [double]           ok        01:06   [<a href="0d-tests/heating_ionize/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/heating_ionize/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="0d-tests/heating_ionize/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:07 = 01:06 + 00:01
+
+</pre>
+<a id="0d-tests/heating_noionize"></a>
+<pre>bonn-intel/samples/0d-tests/heating_noionize: (14/158)
+    Compiling..                               ok        01:06   [<a href="0d-tests/heating_noionize/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/heating_noionize/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="0d-tests/heating_noionize/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:06 = 01:06 + 00:00
+
+</pre>
+<a id="0d-tests/reionization-saha"></a>
+<pre>bonn-intel/samples/0d-tests/reionization-saha: (15/158)
+    Compiling..                               ok        01:27   [<a href="0d-tests/reionization-saha/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/reionization-saha/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="0d-tests/reionization-saha/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:29 = 01:27 + 00:01
+
+</pre>
+<a id="0d-tests/schur_triple_decomp"></a>
+<pre>bonn-intel/samples/0d-tests/schur_triple_decomp: (16/158)
+    Compiling..                               ok        01:29   [<a href="0d-tests/schur_triple_decomp/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/schur_triple_decomp/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="0d-tests/schur_triple_decomp/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:30 = 01:29 + 00:01
+
+</pre>
+<a id="1d-tests/Schwinger-MHD"></a>
+<pre>bonn-intel/samples/1d-tests/Schwinger-MHD: (17/158)
+    Compiling..                               ok        02:05   [<a href="1d-tests/Schwinger-MHD/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/Schwinger-MHD/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/Schwinger-MHD/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:07 = 02:05 + 00:01
+
+</pre>
+<a id="1d-tests/H2_flamespeed"></a>
+<pre>bonn-intel/samples/1d-tests/H2_flamespeed: (18/158)
+    Compiling..                               ok        01:14   [<a href="1d-tests/H2_flamespeed/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/H2_flamespeed/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/H2_flamespeed/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:15 = 01:14 + 00:01
+
+</pre>
+<a id="1d-tests/horndeski_choiceIII"></a>
+<pre>bonn-intel/samples/1d-tests/horndeski_choiceIII: (19/158)
+    Compiling..                               ok        01:17   [<a href="1d-tests/horndeski_choiceIII/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/horndeski_choiceIII/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/horndeski_choiceIII/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:18 = 01:17 + 00:00
+
+</pre>
+<a id="1d-tests/rel-shock"></a>
+<pre>bonn-intel/samples/1d-tests/rel-shock: (20/158)
+    Compiling..                               ok        01:25   [<a href="1d-tests/rel-shock/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/rel-shock/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/rel-shock/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:27 = 01:25 + 00:02
+
+</pre>
+<a id="1d-tests/KT"></a>
+<pre>bonn-intel/samples/1d-tests/KT: (21/158)
+    Compiling..                               ok        01:25   [<a href="1d-tests/KT/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/KT/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/KT/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:26 = 01:25 + 00:00
+
+</pre>
+<a id="1d-tests/inflationary-B-genesis"></a>
+<pre>bonn-intel/samples/1d-tests/inflationary-B-genesis: (22/158)
+    Compiling..                               ok        01:37   [<a href="1d-tests/inflationary-B-genesis/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/inflationary-B-genesis/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/inflationary-B-genesis/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:37 = 01:37 + 00:00
+
+</pre>
+<a id="1d-tests/axionU1back"></a>
+<pre>bonn-intel/samples/1d-tests/axionU1back: (23/158)
+    Compiling..                               ok        00:44   [<a href="1d-tests/axionU1back/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/axionU1back/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/axionU1back/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        00:44 = 00:44 + 00:00
+
+</pre>
+<a id="1d-tests/sine-Gordon"></a>
+<pre>bonn-intel/samples/1d-tests/sine-Gordon: (24/158)
+    Compiling..                               ok        01:10   [<a href="1d-tests/sine-Gordon/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sine-Gordon/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sine-Gordon/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:10 = 01:10 + 00:00
+
+</pre>
+<a id="1d-tests/sine-Gordon_doublet"></a>
+<pre>bonn-intel/samples/1d-tests/sine-Gordon_doublet: (25/158)
+    Compiling..                               ok        01:10   [<a href="1d-tests/sine-Gordon_doublet/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sine-Gordon_doublet/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sine-Gordon_doublet/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:10 = 01:10 + 00:00
+
+</pre>
+<a id="chiral-diffusion"></a>
+<pre>bonn-intel/samples/chiral-diffusion: (26/158)
+    Compiling..                               ok        01:04   [<a href="chiral-diffusion/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="chiral-diffusion/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="chiral-diffusion/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:04 = 01:04 + 00:00
+
+</pre>
+<a id="cosmicray"></a>
+<pre>bonn-intel/samples/cosmicray: (27/158)
+    Compiling..                               ok        01:20   [<a href="cosmicray/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="cosmicray/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="cosmicray/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:20 = 01:20 + 00:00
+
+</pre>
+<a id="1d-tests/sod_10"></a>
+<pre>bonn-intel/samples/1d-tests/sod_10: (28/158)
+    Compiling..                               ok        01:25   [<a href="1d-tests/sod_10/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_10/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sod_10/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:26 = 01:25 + 00:00
+
+</pre>
+<a id="1d-tests/ambipolar_diffusion"></a>
+<pre>bonn-intel/samples/1d-tests/ambipolar_diffusion: (29/158)
+    Compiling..                               ok        01:05   [<a href="1d-tests/ambipolar_diffusion/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/ambipolar_diffusion/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/ambipolar_diffusion/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:06 = 01:05 + 00:01
+
+</pre>
+<a id="GravitationalWaves"></a>
+<pre>bonn-intel/samples/GravitationalWaves: (30/158)
+    Compiling..                               ok        03:05   [<a href="GravitationalWaves/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="GravitationalWaves/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="GravitationalWaves/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:08 = 03:05 + 00:02
+
+</pre>
+<a id="polymer/forced_3dturbulence"></a>
+<pre>bonn-intel/samples/polymer/forced_3dturbulence: (31/158)
+    Compiling..                               ok        01:45   [<a href="polymer/forced_3dturbulence/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="polymer/forced_3dturbulence/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="polymer/forced_3dturbulence/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:47 = 01:45 + 00:01
+
+</pre>
+<a id="testfield_z"></a>
+<pre>bonn-intel/samples/testfield_z: (32/158)
+    Compiling..                               ok        03:59   [<a href="testfield_z/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="testfield_z/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="testfield_z/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        04:03 = 03:59 + 00:03
+
+</pre>
+<a id="random_uu_particles"></a>
+<pre>bonn-intel/samples/random_uu_particles: (33/158)
+    Compiling..                               ok        02:50   [<a href="random_uu_particles/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="random_uu_particles/start.log">log</a>]
+    Running..                                 ok        00:09   [<a href="random_uu_particles/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:59 = 02:50 + 00:09
+
+</pre>
+<a id="1d-tests/solar-atmosphere-temperature"></a>
+<pre>bonn-intel/samples/1d-tests/solar-atmosphere-temperature: (34/158)
+    Compiling..            [double]           ok        00:57   [<a href="1d-tests/solar-atmosphere-temperature/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/solar-atmosphere-temperature/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/solar-atmosphere-temperature/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        00:59 = 00:57 + 00:01
+
+</pre>
+<a id="kin-dynamo"></a>
+<pre>bonn-intel/samples/kin-dynamo: (35/158)
+    Compiling..                               ok        01:19   [<a href="kin-dynamo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="kin-dynamo/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="kin-dynamo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:20 = 01:19 + 00:01
+
+</pre>
+<a id="meissner"></a>
+<pre>bonn-intel/samples/meissner: (36/158)
+    Compiling..            [double]           ok        01:53   [<a href="meissner/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="meissner/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="meissner/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:56 = 01:53 + 00:03
+
+</pre>
+<a id="conv-slab-noequi"></a>
+<pre>bonn-intel/samples/conv-slab-noequi: (37/158)
+    Compiling..                               ok        01:36   [<a href="conv-slab-noequi/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="conv-slab-noequi/start.log">log</a>]
+    Running..                                 ok        00:05   [<a href="conv-slab-noequi/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:41 = 01:36 + 00:05
+
+</pre>
+<a id="2d-tests/selfgravitating-shearwave"></a>
+<pre>bonn-intel/samples/2d-tests/selfgravitating-shearwave: (38/158)
+    Compiling..                               ok        01:51   [<a href="2d-tests/selfgravitating-shearwave/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/selfgravitating-shearwave/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/selfgravitating-shearwave/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:52 = 01:51 + 00:01
+
+</pre>
+<a id="2d-tests/streaming_instability/single-species"></a>
+<pre>bonn-intel/samples/2d-tests/streaming_instability/single-species: (39/158)
+    Compiling..                               ok        02:13   [<a href="2d-tests/streaming_instability/single-species/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/streaming_instability/single-species/start.log">log</a>]
+    Running..                                 ok        00:46   [<a href="2d-tests/streaming_instability/single-species/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:59 = 02:13 + 00:46
+
+</pre>
+<a id="2d-tests/streaming_instability/multi-species"></a>
+<pre>bonn-intel/samples/2d-tests/streaming_instability/multi-species: (40/158)
+    Compiling..                               ok        02:24   [<a href="2d-tests/streaming_instability/multi-species/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/streaming_instability/multi-species/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="2d-tests/streaming_instability/multi-species/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:28 = 02:24 + 00:03
+
+</pre>
+<a id="2d-tests/globaldisc"></a>
+<pre>bonn-intel/samples/2d-tests/globaldisc: (41/158)
+    Compiling..                               ok        01:20   [<a href="2d-tests/globaldisc/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/globaldisc/start.log">log</a>]
+    Running..                                 ok        00:04   [<a href="2d-tests/globaldisc/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:25 = 01:20 + 00:04
+
+</pre>
+<a id="2d-tests/cylindrical_gdisk"></a>
+<pre>bonn-intel/samples/2d-tests/cylindrical_gdisk: (42/158)
+    Compiling..                               ok        02:19   [<a href="2d-tests/cylindrical_gdisk/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/cylindrical_gdisk/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/cylindrical_gdisk/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:19 = 02:19 + 00:00
+
+</pre>
+<a id="2d-tests/planet-disk-fargo"></a>
+<pre>bonn-intel/samples/2d-tests/planet-disk-fargo: (43/158)
+    Compiling..                               ok        02:09   [<a href="2d-tests/planet-disk-fargo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/planet-disk-fargo/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/planet-disk-fargo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:10 = 02:09 + 00:00
+
+</pre>
+<a id="2d-tests/dark-matter"></a>
+<pre>bonn-intel/samples/2d-tests/dark-matter: (44/158)
+    Compiling..                               ok        01:08   [<a href="2d-tests/dark-matter/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/dark-matter/start.log">log</a>]
+    Running..                                 ok        00:10   [<a href="2d-tests/dark-matter/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:19 = 01:08 + 00:10
+
+</pre>
+<a id="2d-tests/meanfield_disp_current"></a>
+<pre>bonn-intel/samples/2d-tests/meanfield_disp_current: (45/158)
+    Compiling..                               ok        01:32   [<a href="2d-tests/meanfield_disp_current/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/meanfield_disp_current/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/meanfield_disp_current/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:34 = 01:32 + 00:01
+
+</pre>
+<a id="disp_current_dynamo"></a>
+<pre>bonn-intel/samples/disp_current_dynamo: (46/158)
+    Compiling..                               ok        02:42   [<a href="disp_current_dynamo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="disp_current_dynamo/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="disp_current_dynamo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:43 = 02:42 + 00:00
+
+</pre>
+<a id="spherical-globaldisk"></a>
+<pre>bonn-intel/samples/spherical-globaldisk: (47/158)
+    Compiling..                               ok        01:49   [<a href="spherical-globaldisk/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="spherical-globaldisk/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="spherical-globaldisk/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:50 = 01:49 + 00:00
+
+</pre>
+<a id="spherical-globaldisk-mhd"></a>
+<pre>bonn-intel/samples/spherical-globaldisk-mhd: (48/158)
+    Compiling..                               ok        03:17   [<a href="spherical-globaldisk-mhd/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="spherical-globaldisk-mhd/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="spherical-globaldisk-mhd/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:17 = 03:17 + 00:00
+
+</pre>
+<a id="spherical-gdisk-planet-thermo"></a>
+<pre>bonn-intel/samples/spherical-gdisk-planet-thermo: (49/158)
+    Compiling..                               ok        01:49   [<a href="spherical-gdisk-planet-thermo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="spherical-gdisk-planet-thermo/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="spherical-gdisk-planet-thermo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:51 = 01:49 + 00:01
+
+</pre>
+<a id="0d-tests/solar_system"></a>
+<pre>bonn-intel/samples/0d-tests/solar_system: (50/158)
+    Compiling..                               ok        01:24   [<a href="0d-tests/solar_system/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/solar_system/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="0d-tests/solar_system/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:25 = 01:24 + 00:00
+
+</pre>
+<a id="mdwarf"></a>
+<pre>bonn-intel/samples/mdwarf: (51/158)
+    Compiling..                               ok        01:52   [<a href="mdwarf/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="mdwarf/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="mdwarf/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:53 = 01:52 + 00:01
+
+</pre>
+<a id="sedimentation"></a>
+<pre>bonn-intel/samples/sedimentation: (52/158)
+    Compiling..                               ok        01:33   [<a href="sedimentation/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="sedimentation/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="sedimentation/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:34 = 01:33 + 00:01
+
+</pre>
+<a id="MRI-turbulence_hyper"></a>
+<pre>bonn-intel/samples/MRI-turbulence_hyper: (53/158)
+    Compiling..            [double]           ok        03:26   [<a href="MRI-turbulence_hyper/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="MRI-turbulence_hyper/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="MRI-turbulence_hyper/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:29 = 03:26 + 00:02
+
+</pre>
+<a id="dust_turb_globaldisk"></a>
+<pre>bonn-intel/samples/dust_turb_globaldisk: (54/158)
+    Compiling..                               ok        02:59   [<a href="dust_turb_globaldisk/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="dust_turb_globaldisk/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="dust_turb_globaldisk/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:01 = 02:59 + 00:02
+
+</pre>
+<a id="geodynamo"></a>
+<pre>bonn-intel/samples/geodynamo: (55/158)
+    Compiling..                               ok        01:35   [<a href="geodynamo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="geodynamo/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="geodynamo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:39 = 01:35 + 00:03
+
+</pre>
+<a id="2d-tests/cylinder_deposition"></a>
+<pre>bonn-intel/samples/2d-tests/cylinder_deposition: (56/158)
+    Compiling..                               ok        01:10   [<a href="2d-tests/cylinder_deposition/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/cylinder_deposition/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/cylinder_deposition/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:12 = 01:10 + 00:01
+
+</pre>
+<a id="2d-tests/selfgravdisk-deadzone-dust"></a>
+<pre>bonn-intel/samples/2d-tests/selfgravdisk-deadzone-dust: (57/158)
+    Compiling..                               ok        01:28   [<a href="2d-tests/selfgravdisk-deadzone-dust/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/selfgravdisk-deadzone-dust/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/selfgravdisk-deadzone-dust/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:30 = 01:28 + 00:01
+
+</pre>
+<a id="2d-tests/spherical_viscous_ring"></a>
+<pre>bonn-intel/samples/2d-tests/spherical_viscous_ring: (58/158)
+    Compiling..                               ok        01:22   [<a href="2d-tests/spherical_viscous_ring/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/spherical_viscous_ring/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/spherical_viscous_ring/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:22 = 01:22 + 00:00
+
+</pre>
+<a id="2d-tests/field-loop-fargo"></a>
+<pre>bonn-intel/samples/2d-tests/field-loop-fargo: (59/158)
+    Compiling..                               ok        02:32   [<a href="2d-tests/field-loop-fargo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/field-loop-fargo/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/field-loop-fargo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:33 = 02:32 + 00:01
+
+</pre>
+<a id="baroclinic"></a>
+<pre>bonn-intel/samples/baroclinic: (60/158)
+    Compiling..                               ok        03:12   [<a href="baroclinic/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="baroclinic/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="baroclinic/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:15 = 03:12 + 00:02
+
+</pre>
+<a id="1d-tests/sedimentation-noneq-blocks"></a>
+<pre>bonn-intel/samples/1d-tests/sedimentation-noneq-blocks: (61/158)
+    Compiling..                               ok        01:27   [<a href="1d-tests/sedimentation-noneq-blocks/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sedimentation-noneq-blocks/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/sedimentation-noneq-blocks/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:29 = 01:27 + 00:01
+
+</pre>
+<a id="1d-tests/alphadisk"></a>
+<pre>bonn-intel/samples/1d-tests/alphadisk: (62/158)
+    Compiling..                               ok        01:13   [<a href="1d-tests/alphadisk/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/alphadisk/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/alphadisk/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:14 = 01:13 + 00:01
+
+</pre>
+<a id="implicit_resistivity"></a>
+<pre>bonn-intel/samples/implicit_resistivity: (63/158)
+    Compiling..                               ok        01:34   [<a href="implicit_resistivity/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="implicit_resistivity/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="implicit_resistivity/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:37 = 01:34 + 00:02
+
+</pre>
+<a id="debris-photoelectric-fluid"></a>
+<pre>bonn-intel/samples/debris-photoelectric-fluid: (64/158)
+    Compiling..                               ok        02:24   [<a href="debris-photoelectric-fluid/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="debris-photoelectric-fluid/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="debris-photoelectric-fluid/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:25 = 02:24 + 00:01
+
+</pre>
+<a id="2d-tests/debris-photoeletric-streaming"></a>
+<pre>bonn-intel/samples/2d-tests/debris-photoeletric-streaming: (65/158)
+    Compiling..                               ok        02:05   [<a href="2d-tests/debris-photoeletric-streaming/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/debris-photoeletric-streaming/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/debris-photoeletric-streaming/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:06 = 02:05 + 00:00
+
+</pre>
+<a id="2d-tests/Kelvin-Helmholtz"></a>
+<pre>bonn-intel/samples/2d-tests/Kelvin-Helmholtz: (66/158)
+    Compiling..                               ok        01:53   [<a href="2d-tests/Kelvin-Helmholtz/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/Kelvin-Helmholtz/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/Kelvin-Helmholtz/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:54 = 01:53 + 00:00
+
+</pre>
+<a id="2d-tests/selfgravdisk-planet-dust"></a>
+<pre>bonn-intel/samples/2d-tests/selfgravdisk-planet-dust: (67/158)
+    Compiling..                               ok        01:29   [<a href="2d-tests/selfgravdisk-planet-dust/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/selfgravdisk-planet-dust/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/selfgravdisk-planet-dust/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:31 = 01:29 + 00:01
+
+</pre>
+<a id="cylindrical-globaldisk-dzone"></a>
+<pre>bonn-intel/samples/cylindrical-globaldisk-dzone: (68/158)
+    Compiling..                               ok        02:32   [<a href="cylindrical-globaldisk-dzone/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="cylindrical-globaldisk-dzone/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="cylindrical-globaldisk-dzone/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:33 = 02:32 + 00:01
+
+</pre>
+<a id="2d-tests/selfgravdisk-logspirals"></a>
+<pre>bonn-intel/samples/2d-tests/selfgravdisk-logspirals: (69/158)
+    Compiling..                               ok        02:18   [<a href="2d-tests/selfgravdisk-logspirals/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/selfgravdisk-logspirals/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/selfgravdisk-logspirals/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:19 = 02:18 + 00:00
+
+</pre>
+<a id="2d-tests/turbulent_potential"></a>
+<pre>bonn-intel/samples/2d-tests/turbulent_potential: (70/158)
+    Compiling..                               ok        02:40   [<a href="2d-tests/turbulent_potential/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/turbulent_potential/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/turbulent_potential/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:41 = 02:40 + 00:01
+
+</pre>
+<a id="2d-tests/WhiteDwarfDisk"></a>
+<pre>bonn-intel/samples/2d-tests/WhiteDwarfDisk: (71/158)
+    Compiling..                               ok        02:06   [<a href="2d-tests/WhiteDwarfDisk/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/WhiteDwarfDisk/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/WhiteDwarfDisk/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:06 = 02:06 + 00:00
+
+</pre>
+<a id="2d-tests/cylinder_ogrid_thermo_chem"></a>
+<pre>bonn-intel/samples/2d-tests/cylinder_ogrid_thermo_chem: (72/158)
+    Compiling..                               ok        01:19   [<a href="2d-tests/cylinder_ogrid_thermo_chem/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/cylinder_ogrid_thermo_chem/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="2d-tests/cylinder_ogrid_thermo_chem/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:23 = 01:19 + 00:04
+
+</pre>
+<a id="2d-tests/shallow-water"></a>
+<pre>bonn-intel/samples/2d-tests/shallow-water: (73/158)
+    Compiling..                               ok        01:17   [<a href="2d-tests/shallow-water/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/shallow-water/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/shallow-water/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:17 = 01:17 + 00:00
+
+</pre>
+<a id="2d-tests/torque_migration_noniso"></a>
+<pre>bonn-intel/samples/2d-tests/torque_migration_noniso: (74/158)
+    Compiling..                               ok        01:18   [<a href="2d-tests/torque_migration_noniso/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/torque_migration_noniso/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="2d-tests/torque_migration_noniso/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:21 = 01:18 + 00:03
+
+</pre>
+<a id="sink-particles"></a>
+<pre>bonn-intel/samples/sink-particles: (75/158)
+    Compiling..                               ok        01:55   [<a href="sink-particles/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="sink-particles/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="sink-particles/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:56 = 01:55 + 00:01
+
+</pre>
+<a id="2d-tests/jupiter-atmosphere-cyclogenesis"></a>
+<pre>bonn-intel/samples/2d-tests/jupiter-atmosphere-cyclogenesis: (76/158)
+    Compiling..                               ok        01:59   [<a href="2d-tests/jupiter-atmosphere-cyclogenesis/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/jupiter-atmosphere-cyclogenesis/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/jupiter-atmosphere-cyclogenesis/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:00 = 01:59 + 00:00
+
+</pre>
+<a id="convective-overstability-particles"></a>
+<pre>bonn-intel/samples/convective-overstability-particles: (77/158)
+    Compiling..                               ok        03:14   [<a href="convective-overstability-particles/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="convective-overstability-particles/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="convective-overstability-particles/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:16 = 03:14 + 00:01
+
+</pre>
+<a id="streaming-instability-sink"></a>
+<pre>bonn-intel/samples/streaming-instability-sink: (78/158)
+    Compiling..                               ok        02:10   [<a href="streaming-instability-sink/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="streaming-instability-sink/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="streaming-instability-sink/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:11 = 02:10 + 00:01
+
+</pre>
+<a id="1d-tests/hyperdiffusion"></a>
+<pre>bonn-intel/samples/1d-tests/hyperdiffusion: (79/158)
+    Compiling..                               ok        01:34   [<a href="1d-tests/hyperdiffusion/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/hyperdiffusion/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/hyperdiffusion/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:34 = 01:34 + 00:00
+
+</pre>
+<a id="2d-tests/eccentricity-decay"></a>
+<pre>bonn-intel/samples/2d-tests/eccentricity-decay: (80/158)
+    Compiling..                               ok        02:19   [<a href="2d-tests/eccentricity-decay/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/eccentricity-decay/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/eccentricity-decay/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:20 = 02:19 + 00:00
+
+</pre>
+<a id="interstellar"></a>
+<pre>bonn-intel/samples/interstellar: (81/158)
+    Compiling..                               ok        01:45   [<a href="interstellar/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="interstellar/start.log">log</a>]
+    Running..                                 ok        00:10   [<a href="interstellar/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:56 = 01:45 + 00:11
+
+</pre>
+<a id="supernova-driven-turbulence/1Dhd_init_equidistant"></a>
+<pre>bonn-intel/samples/supernova-driven-turbulence/1Dhd_init_equidistant: (82/158)
+    Compiling..                               ok        01:00   [<a href="supernova-driven-turbulence/1Dhd_init_equidistant/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="supernova-driven-turbulence/1Dhd_init_equidistant/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="supernova-driven-turbulence/1Dhd_init_equidistant/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:03 = 01:00 + 00:02
+
+</pre>
+<a id="backreact_infl"></a>
+<pre>bonn-intel/samples/backreact_infl: (83/158)
+    Compiling..                               ok        03:14   [<a href="backreact_infl/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="backreact_infl/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="backreact_infl/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:14 = 03:14 + 00:00
+
+</pre>
+<a id="backreact_infl2"></a>
+<pre>bonn-intel/samples/backreact_infl2: (84/158)
+    Compiling..                               ok        03:17   [<a href="backreact_infl2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="backreact_infl2/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="backreact_infl2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:17 = 03:17 + 00:00
+
+</pre>
+<a id="Schwinger"></a>
+<pre>bonn-intel/samples/Schwinger: (85/158)
+    Compiling..                               ok        03:26   [<a href="Schwinger/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="Schwinger/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="Schwinger/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:28 = 03:26 + 00:02
+
+</pre>
+<a id="Schwinger2"></a>
+<pre>bonn-intel/samples/Schwinger2: (86/158)
+    Compiling..                               ok        03:24   [<a href="Schwinger2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="Schwinger2/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="Schwinger2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:26 = 03:24 + 00:02
+
+</pre>
+<a id="electroweak_SU2_Higgs"></a>
+<pre>bonn-intel/samples/electroweak_SU2_Higgs: (87/158)
+    Compiling..                               ok        02:40   [<a href="electroweak_SU2_Higgs/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="electroweak_SU2_Higgs/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="electroweak_SU2_Higgs/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:41 = 02:40 + 00:00
+
+</pre>
+<a id="0d-tests/heating_ionize_planck"></a>
+<pre>bonn-intel/samples/0d-tests/heating_ionize_planck: (88/158)
+    Compiling..            [double]           ok        01:08   [<a href="0d-tests/heating_ionize_planck/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/heating_ionize_planck/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="0d-tests/heating_ionize_planck/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:09 = 01:08 + 00:00
+
+</pre>
+<a id="0d-tests/chemistry_aped"></a>
+<pre>bonn-intel/samples/0d-tests/chemistry_aped: (89/158)
+    Compiling..                               ok        01:08   [<a href="0d-tests/chemistry_aped/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="0d-tests/chemistry_aped/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="0d-tests/chemistry_aped/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:08 = 01:08 + 00:00
+
+</pre>
+<a id="1d-tests/conduction/c1_readstrat"></a>
+<pre>bonn-intel/samples/1d-tests/conduction/c1_readstrat: (90/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/conduction/c1_readstrat/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/conduction/c1_readstrat/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/conduction/c1_readstrat/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 00:59 + 00:00
+
+</pre>
+<a id="1d-tests/conduction/c1_readstrat_ghost"></a>
+<pre>bonn-intel/samples/1d-tests/conduction/c1_readstrat_ghost: (91/158)
+    Compiling..                               ok        01:00   [<a href="1d-tests/conduction/c1_readstrat_ghost/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/conduction/c1_readstrat_ghost/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/conduction/c1_readstrat_ghost/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 01:00 + 00:00
+
+</pre>
+<a id="1d-tests/conduction/cT1"></a>
+<pre>bonn-intel/samples/1d-tests/conduction/cT1: (92/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/conduction/cT1/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/conduction/cT1/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/conduction/cT1/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 00:59 + 00:00
+
+</pre>
+<a id="1d-tests/conduction/cT1_readstrat"></a>
+<pre>bonn-intel/samples/1d-tests/conduction/cT1_readstrat: (93/158)
+    Compiling..                               ok        01:00   [<a href="1d-tests/conduction/cT1_readstrat/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/conduction/cT1_readstrat/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/conduction/cT1_readstrat/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 01:00 + 00:00
+
+</pre>
+<a id="1d-tests/conduction/cTrho"></a>
+<pre>bonn-intel/samples/1d-tests/conduction/cTrho: (94/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/conduction/cTrho/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/conduction/cTrho/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/conduction/cTrho/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 00:59 + 00:00
+
+</pre>
+<a id="1d-tests/conduction/Fgs"></a>
+<pre>bonn-intel/samples/1d-tests/conduction/Fgs: (95/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/conduction/Fgs/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/conduction/Fgs/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/conduction/Fgs/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 00:59 + 00:00
+
+</pre>
+<a id="1d-tests/jeans-drag-dustpar-x"></a>
+<pre>bonn-intel/samples/1d-tests/jeans-drag-dustpar-x: (96/158)
+    Compiling..                               ok        01:05   [<a href="1d-tests/jeans-drag-dustpar-x/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/jeans-drag-dustpar-x/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/jeans-drag-dustpar-x/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:06 = 01:05 + 00:00
+
+</pre>
+<a id="1d-tests/jeans-x"></a>
+<pre>bonn-intel/samples/1d-tests/jeans-x: (97/158)
+    Compiling..                               ok        01:21   [<a href="1d-tests/jeans-x/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/jeans-x/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/jeans-x/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:22 = 01:21 + 00:00
+
+</pre>
+<a id="bonnor_ebert_sphere"></a>
+<pre>bonn-intel/samples/bonnor_ebert_sphere: (98/158)
+    Compiling..                               ok        01:53   [<a href="bonnor_ebert_sphere/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="bonnor_ebert_sphere/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="bonnor_ebert_sphere/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:55 = 01:53 + 00:02
+
+</pre>
+<a id="1d-tests/sod_100"></a>
+<pre>bonn-intel/samples/1d-tests/sod_100: (99/158)
+    Compiling..                               ok        01:21   [<a href="1d-tests/sod_100/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_100/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sod_100/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:22 = 01:21 + 00:00
+
+</pre>
+<a id="1d-tests/sod_10s"></a>
+<pre>bonn-intel/samples/1d-tests/sod_10s: (100/158)
+    Compiling..                               ok        01:21   [<a href="1d-tests/sod_10s/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_10s/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sod_10s/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:22 = 01:21 + 00:00
+
+</pre>
+<a id="1d-tests/sod_10y"></a>
+<pre>bonn-intel/samples/1d-tests/sod_10y: (101/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/sod_10y/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_10y/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/sod_10y/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 00:59 + 00:01
+
+</pre>
+<a id="1d-tests/sod_1000"></a>
+<pre>bonn-intel/samples/1d-tests/sod_1000: (102/158)
+    Compiling..                               ok        01:21   [<a href="1d-tests/sod_1000/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_1000/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sod_1000/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:21 = 01:21 + 00:00
+
+</pre>
+<a id="1d-tests/sod_100s"></a>
+<pre>bonn-intel/samples/1d-tests/sod_100s: (103/158)
+    Compiling..                               ok        01:21   [<a href="1d-tests/sod_100s/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_100s/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sod_100s/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:22 = 01:21 + 00:00
+
+</pre>
+<a id="1d-tests/sod_10sy"></a>
+<pre>bonn-intel/samples/1d-tests/sod_10sy: (104/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/sod_10sy/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_10sy/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/sod_10sy/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:00 = 00:59 + 00:01
+
+</pre>
+<a id="1d-tests/sod_10sz"></a>
+<pre>bonn-intel/samples/1d-tests/sod_10sz: (105/158)
+    Compiling..                               ok        00:59   [<a href="1d-tests/sod_10sz/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_10sz/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/sod_10sz/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:01 = 00:59 + 00:01
+
+</pre>
+<a id="1d-tests/sod_10sho"></a>
+<pre>bonn-intel/samples/1d-tests/sod_10sho: (106/158)
+    Compiling..                               ok        01:21   [<a href="1d-tests/sod_10sho/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/sod_10sho/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/sod_10sho/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:21 = 01:21 + 00:00
+
+</pre>
+<a id="1d-tests/toomre-x"></a>
+<pre>bonn-intel/samples/1d-tests/toomre-x: (107/158)
+    Compiling..                               ok        01:16   [<a href="1d-tests/toomre-x/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/toomre-x/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="1d-tests/toomre-x/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:16 = 01:16 + 00:00
+
+</pre>
+<a id="2d-tests/bubble"></a>
+<pre>bonn-intel/samples/2d-tests/bubble: (108/158)
+    Compiling..                               ok        01:11   [<a href="2d-tests/bubble/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/bubble/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/bubble/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:11 = 01:11 + 00:00
+
+</pre>
+<a id="2d-tests/conv-slab-MLT"></a>
+<pre>bonn-intel/samples/2d-tests/conv-slab-MLT: (109/158)
+    Compiling..                               ok        01:11   [<a href="2d-tests/conv-slab-MLT/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/conv-slab-MLT/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/conv-slab-MLT/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:11 = 01:11 + 00:00
+
+</pre>
+<a id="2d-tests/2d_methane_flame"></a>
+<pre>bonn-intel/samples/2d-tests/2d_methane_flame: (110/158)
+    Compiling..                               ok        01:53   [<a href="2d-tests/2d_methane_flame/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/2d_methane_flame/start.log">log</a>]
+    Running..                                 ok        00:08   [<a href="2d-tests/2d_methane_flame/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:02 = 01:53 + 00:08
+
+</pre>
+<a id="2d-tests/boussinesq_convection"></a>
+<pre>bonn-intel/samples/2d-tests/boussinesq_convection: (111/158)
+    Compiling..                               ok        02:12   [<a href="2d-tests/boussinesq_convection/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/boussinesq_convection/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/boussinesq_convection/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:12 = 02:12 + 00:00
+
+</pre>
+<a id="2d-tests/chiral_dynamo"></a>
+<pre>bonn-intel/samples/2d-tests/chiral_dynamo: (112/158)
+    Compiling..                               ok        02:46   [<a href="2d-tests/chiral_dynamo/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/chiral_dynamo/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/chiral_dynamo/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:47 = 02:46 + 00:00
+
+</pre>
+<a id="2d-tests/falling_thermal_cyl"></a>
+<pre>bonn-intel/samples/2d-tests/falling_thermal_cyl: (113/158)
+    Compiling..                               ok        01:16   [<a href="2d-tests/falling_thermal_cyl/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/falling_thermal_cyl/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="2d-tests/falling_thermal_cyl/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:18 = 01:16 + 00:01
+
+</pre>
+<a id="2d-tests/radiation_doppler"></a>
+<pre>bonn-intel/samples/2d-tests/radiation_doppler: (114/158)
+    Compiling..                               ok        01:24   [<a href="2d-tests/radiation_doppler/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/radiation_doppler/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="2d-tests/radiation_doppler/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:28 = 01:24 + 00:03
+
+</pre>
+<a id="2d-tests/A3+chi11+Ra1e5"></a>
+<pre>bonn-intel/samples/2d-tests/A3+chi11+Ra1e5: (115/158)
+    Compiling..                               ok        02:31   [<a href="2d-tests/A3+chi11+Ra1e5/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/A3+chi11+Ra1e5/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="2d-tests/A3+chi11+Ra1e5/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:33 = 02:31 + 00:02
+
+</pre>
+<a id="2d-tests/smith-hutton-nonequi"></a>
+<pre>bonn-intel/samples/2d-tests/smith-hutton-nonequi: (116/158)
+    Compiling..                               ok        02:00   [<a href="2d-tests/smith-hutton-nonequi/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="2d-tests/smith-hutton-nonequi/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="2d-tests/smith-hutton-nonequi/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:01 = 02:00 + 00:00
+
+</pre>
+<a id="cartesian-convection-kramers-chimax"></a>
+<pre>bonn-intel/samples/cartesian-convection-kramers-chimax: (117/158)
+    Compiling..                               ok        01:36   [<a href="cartesian-convection-kramers-chimax/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="cartesian-convection-kramers-chimax/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="cartesian-convection-kramers-chimax/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:37 = 01:36 + 00:01
+
+</pre>
+<a id="cartesian-convection-kramers-chimax_cp_2"></a>
+<pre>bonn-intel/samples/cartesian-convection-kramers-chimax_cp_2: (118/158)
+    Compiling..                               ok        01:36   [<a href="cartesian-convection-kramers-chimax_cp_2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="cartesian-convection-kramers-chimax_cp_2/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="cartesian-convection-kramers-chimax_cp_2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:38 = 01:36 + 00:01
+
+</pre>
+<a id="continuous-forcing-from-file"></a>
+<pre>bonn-intel/samples/continuous-forcing-from-file: (119/158)
+    Compiling..                               ok        01:45   [<a href="continuous-forcing-from-file/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="continuous-forcing-from-file/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="continuous-forcing-from-file/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:46 = 01:45 + 00:00
+
+</pre>
+<a id="continuous-forcing-from_file_h5"></a>
+<pre>bonn-intel/samples/continuous-forcing-from_file_h5: (120/158)
+    Compiling..                               ok        01:31   [<a href="continuous-forcing-from_file_h5/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="continuous-forcing-from_file_h5/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="continuous-forcing-from_file_h5/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:32 = 01:31 + 00:00
+
+</pre>
+<a id="conv-slab"></a>
+<pre>bonn-intel/samples/conv-slab: (121/158)
+    Compiling..            [double]           ok        01:36   [<a href="conv-slab/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="conv-slab/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="conv-slab/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:40 = 01:36 + 00:04
+
+</pre>
+<a id="conv-slab_cp_2"></a>
+<pre>bonn-intel/samples/conv-slab_cp_2: (122/158)
+    Compiling..            [double]           ok        01:39   [<a href="conv-slab_cp_2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="conv-slab_cp_2/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="conv-slab_cp_2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:44 = 01:39 + 00:04
+
+</pre>
+<a id="conv-slab_Fgs"></a>
+<pre>bonn-intel/samples/conv-slab_Fgs: (123/158)
+    Compiling..                               ok        01:39   [<a href="conv-slab_Fgs/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="conv-slab_Fgs/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="conv-slab_Fgs/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:42 = 01:39 + 00:03
+
+</pre>
+<a id="advective_gauge"></a>
+<pre>bonn-intel/samples/advective_gauge: (124/158)
+    Compiling..                               ok        04:47   [<a href="advective_gauge/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="advective_gauge/start.log">log</a>]
+    Running..                                 ok        00:04   [<a href="advective_gauge/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        04:52 = 04:47 + 00:05
+
+</pre>
+<a id="interlocked-fluxrings"></a>
+<pre>bonn-intel/samples/interlocked-fluxrings: (125/158)
+    Compiling..            [double]           ok        03:27   [<a href="interlocked-fluxrings/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="interlocked-fluxrings/start.log">log</a>]
+    Running..                                 ok        00:04   [<a href="interlocked-fluxrings/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:32 = 03:27 + 00:05
+
+</pre>
+<a id="conv-slab-flat"></a>
+<pre>bonn-intel/samples/conv-slab-flat: (126/158)
+    Compiling..                               ok        01:10   [<a href="conv-slab-flat/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="conv-slab-flat/start.log">log</a>]
+    Running..                                 ok        00:08   [<a href="conv-slab-flat/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:19 = 01:10 + 00:08
+
+</pre>
+<a id="coronae_heatflux_boris"></a>
+<pre>bonn-intel/samples/coronae_heatflux_boris: (127/158)
+    Compiling..                               ok        01:49   [<a href="coronae_heatflux_boris/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="coronae_heatflux_boris/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="coronae_heatflux_boris/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:52 = 01:49 + 00:03
+
+</pre>
+<a id="decay-reconnection"></a>
+<pre>bonn-intel/samples/decay-reconnection: (128/158)
+    Compiling..                               ok        03:26   [<a href="decay-reconnection/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="decay-reconnection/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="decay-reconnection/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:28 = 03:26 + 00:02
+
+</pre>
+<a id="falling_thermal"></a>
+<pre>bonn-intel/samples/falling_thermal: (129/158)
+    Compiling..                               ok        01:57   [<a href="falling_thermal/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="falling_thermal/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="falling_thermal/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:01 = 01:57 + 00:04
+
+</pre>
+<a id="fcont_TG"></a>
+<pre>bonn-intel/samples/fcont_TG: (130/158)
+    Compiling..                               ok        02:09   [<a href="fcont_TG/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="fcont_TG/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="fcont_TG/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:10 = 02:09 + 00:00
+
+</pre>
+<a id="helical-MHDturb_HDF5"></a>
+<pre>bonn-intel/samples/helical-MHDturb_HDF5: (131/158)
+    Compiling..                               ok        02:11   [<a href="helical-MHDturb_HDF5/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="helical-MHDturb_HDF5/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="helical-MHDturb_HDF5/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:14 = 02:11 + 00:02
+
+</pre>
+<a id="helical-MHDturb-noncube"></a>
+<pre>bonn-intel/samples/helical-MHDturb-noncube: (132/158)
+    Compiling..                               ok        01:59   [<a href="helical-MHDturb-noncube/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="helical-MHDturb-noncube/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="helical-MHDturb-noncube/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:02 = 01:59 + 00:03
+
+</pre>
+<a id="supernova-driven-turbulence/cosmic_ray_ism"></a>
+<pre>bonn-intel/samples/supernova-driven-turbulence/cosmic_ray_ism: (133/158)
+    Compiling..                               ok        01:44   [<a href="supernova-driven-turbulence/cosmic_ray_ism/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="supernova-driven-turbulence/cosmic_ray_ism/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="supernova-driven-turbulence/cosmic_ray_ism/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:46 = 01:44 + 00:01
+
+</pre>
+<a id="output_times"></a>
+<pre>bonn-intel/samples/output_times: (134/158)
+    Compiling..                               ok        01:38   [<a href="output_times/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="output_times/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="output_times/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:39 = 01:38 + 00:00
+
+</pre>
+<a id="power_xy/complex"></a>
+<pre>bonn-intel/samples/power_xy/complex: (135/158)
+    Compiling..                               ok        01:38   [<a href="power_xy/complex/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/complex/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="power_xy/complex/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:42 = 01:38 + 00:03
+
+</pre>
+<a id="power_xy/complex_iodist"></a>
+<pre>bonn-intel/samples/power_xy/complex_iodist: (136/158)
+    Compiling..                               ok        01:40   [<a href="power_xy/complex_iodist/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/complex_iodist/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="power_xy/complex_iodist/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:44 = 01:40 + 00:03
+
+</pre>
+<a id="power_xy/complex_lpowerxyhdf5/nprocx_2"></a>
+<pre>bonn-intel/samples/power_xy/complex_lpowerxyhdf5/nprocx_2: (137/158)
+    Compiling..                               ok        01:31   [<a href="power_xy/complex_lpowerxyhdf5/nprocx_2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/complex_lpowerxyhdf5/nprocx_2/start.log">log</a>]
+    Running..                                 ok        00:04   [<a href="power_xy/complex_lpowerxyhdf5/nprocx_2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:36 = 01:31 + 00:04
+
+</pre>
+<a id="power_xy/complex_lpowerxyhdf5/nprocy_2"></a>
+<pre>bonn-intel/samples/power_xy/complex_lpowerxyhdf5/nprocy_2: (138/158)
+    Compiling..                               ok        01:39   [<a href="power_xy/complex_lpowerxyhdf5/nprocy_2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/complex_lpowerxyhdf5/nprocy_2/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="power_xy/complex_lpowerxyhdf5/nprocy_2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:43 = 01:39 + 00:03
+
+</pre>
+<a id="power_xy/complex_nprocz_2"></a>
+<pre>bonn-intel/samples/power_xy/complex_nprocz_2: (139/158)
+    Compiling..                               ok        01:37   [<a href="power_xy/complex_nprocz_2/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/complex_nprocz_2/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="power_xy/complex_nprocz_2/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:41 = 01:37 + 00:04
+
+</pre>
+<a id="power_xy/integrate_shell"></a>
+<pre>bonn-intel/samples/power_xy/integrate_shell: (140/158)
+    Compiling..                               ok        01:38   [<a href="power_xy/integrate_shell/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/integrate_shell/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="power_xy/integrate_shell/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:42 = 01:38 + 00:03
+
+</pre>
+<a id="power_xy/integrate_shell_z"></a>
+<pre>bonn-intel/samples/power_xy/integrate_shell_z: (141/158)
+    Compiling..                               ok        01:38   [<a href="power_xy/integrate_shell_z/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="power_xy/integrate_shell_z/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="power_xy/integrate_shell_z/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:42 = 01:38 + 00:03
+
+</pre>
+<a id="renovating-flow"></a>
+<pre>bonn-intel/samples/renovating-flow: (142/158)
+    Compiling..                               ok        01:36   [<a href="renovating-flow/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="renovating-flow/start.log">log</a>]
+    Running..                                 ok        00:05   [<a href="renovating-flow/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:42 = 01:36 + 00:06
+
+</pre>
+<a id="testfield_nonlin_z"></a>
+<pre>bonn-intel/samples/testfield_nonlin_z: (143/158)
+    Compiling..                               ok        01:51   [<a href="testfield_nonlin_z/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="testfield_nonlin_z/start.log">log</a>]
+    Running..                                 ok        00:17   [<a href="testfield_nonlin_z/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:09 = 01:51 + 00:18
+
+</pre>
+<a id="test_farray_alloc"></a>
+<pre>bonn-intel/samples/test_farray_alloc: (144/158)
+    Compiling..                               ok        02:05   [<a href="test_farray_alloc/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="test_farray_alloc/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="test_farray_alloc/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:08 = 02:05 + 00:02
+
+</pre>
+<a id="spherical-convection"></a>
+<pre>bonn-intel/samples/spherical-convection: (145/158)
+    Compiling..                               ok        01:42   [<a href="spherical-convection/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="spherical-convection/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="spherical-convection/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:44 = 01:42 + 00:01
+
+</pre>
+<a id="spherical-convection-corona"></a>
+<pre>bonn-intel/samples/spherical-convection-corona: (146/158)
+    Compiling..                               ok        02:01   [<a href="spherical-convection-corona/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="spherical-convection-corona/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="spherical-convection-corona/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:03 = 02:01 + 00:02
+
+</pre>
+<a id="small-scale-dynamo_slope-limited-diffusion"></a>
+<pre>bonn-intel/samples/small-scale-dynamo_slope-limited-diffusion: (147/158)
+    Compiling..                               ok        03:36   [<a href="small-scale-dynamo_slope-limited-diffusion/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="small-scale-dynamo_slope-limited-diffusion/start.log">log</a>]
+    Running..                                 ok        00:00   [<a href="small-scale-dynamo_slope-limited-diffusion/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        03:37 = 03:36 + 00:01
+
+</pre>
+<a id="meanfield_special_e_tensor_GCD"></a>
+<pre>bonn-intel/samples/meanfield_special_e_tensor_GCD: (148/158)
+    Compiling..                               ok        02:15   [<a href="meanfield_special_e_tensor_GCD/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="meanfield_special_e_tensor_GCD/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="meanfield_special_e_tensor_GCD/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:17 = 02:15 + 00:01
+
+</pre>
+<a id="dust-accretion"></a>
+<pre>bonn-intel/samples/dust-accretion: (149/158)
+    Compiling..                               ok        02:14   [<a href="dust-accretion/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="dust-accretion/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="dust-accretion/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:17 = 02:14 + 00:02
+
+</pre>
+<a id="superparticle_condensation"></a>
+<pre>bonn-intel/samples/superparticle_condensation: (150/158)
+    Compiling..                               ok        02:16   [<a href="superparticle_condensation/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="superparticle_condensation/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="superparticle_condensation/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:18 = 02:16 + 00:01
+
+</pre>
+<a id="mdwarf-ss-running-aver"></a>
+<pre>bonn-intel/samples/mdwarf-ss-running-aver: (151/158)
+    Compiling..                               ok        02:06   [<a href="mdwarf-ss-running-aver/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="mdwarf-ss-running-aver/start.log">log</a>]
+    Running..                                 ok        00:48   [<a href="mdwarf-ss-running-aver/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:54 = 02:06 + 00:48
+
+</pre>
+<a id="mdwarf-ss-running-aver-gpu"></a>
+<pre>bonn-intel/samples/mdwarf-ss-running-aver-gpu: (152/158)
+    Compiling..                               ok        01:24   [<a href="mdwarf-ss-running-aver-gpu/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="mdwarf-ss-running-aver-gpu/start.log">log</a>]
+    Running..                                 ok        00:35   [<a href="mdwarf-ss-running-aver-gpu/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:00 = 01:24 + 00:35
+
+</pre>
+<a id="star-in-a-box-giant-Kprof"></a>
+<pre>bonn-intel/samples/star-in-a-box-giant-Kprof: (153/158)
+    Compiling..                               ok        02:02   [<a href="star-in-a-box-giant-Kprof/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="star-in-a-box-giant-Kprof/start.log">log</a>]
+    Running..                                 ok        00:41   [<a href="star-in-a-box-giant-Kprof/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:44 = 02:02 + 00:41
+
+</pre>
+<a id="preheating-gr"></a>
+<pre>bonn-intel/samples/preheating-gr: (154/158)
+    Compiling..                               ok        02:11   [<a href="preheating-gr/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="preheating-gr/start.log">log</a>]
+    Running..                                 ok        00:03   [<a href="preheating-gr/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        02:15 = 02:11 + 00:03
+
+</pre>
+<a id="cartesian-convection-entropy-rain"></a>
+<pre>bonn-intel/samples/cartesian-convection-entropy-rain: (155/158)
+    Compiling..                               ok        01:20   [<a href="cartesian-convection-entropy-rain/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="cartesian-convection-entropy-rain/start.log">log</a>]
+    Running..                                 ok        00:02   [<a href="cartesian-convection-entropy-rain/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:23 = 01:20 + 00:02
+
+</pre>
+<a id="1d-tests/read_ell_from_table_corrected"></a>
+<pre>bonn-intel/samples/1d-tests/read_ell_from_table_corrected: (156/158)
+    Compiling..                               ok        01:40   [<a href="1d-tests/read_ell_from_table_corrected/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/read_ell_from_table_corrected/start.log">log</a>]
+    Running..                                 ok        00:01   [<a href="1d-tests/read_ell_from_table_corrected/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:41 = 01:40 + 00:01
+
+</pre>
+<a id="0d-tests/coala"></a>
+<pre>bonn-intel/samples/0d-tests/coala: (157/158)
+    Compiling..                               not ok:   02:04   [<a href="0d-tests/coala/build.log">log</a>]
+
+===> Test failed at latest with revision:
+SVN: 46641
+GIT: <a href="https://github.com/pencil-code/pencil-code/commit/3857bab0816c3b5dcafc0b4d4a7c1b5ba2be7bd6">3857bab0816c3b5dcafc0b4d4a7c1b5ba2be7bd6</a>
+Sun Dec  6 07:36:50 2026
+
+</pre>
+<a id="1d-tests/gw_induced_mhd_waves"></a>
+<pre>bonn-intel/samples/1d-tests/gw_induced_mhd_waves: (158/158)
+    Compiling..                               ok        01:38   [<a href="1d-tests/gw_induced_mhd_waves/build.log">log</a>]
+    Starting..                                ok        00:00   [<a href="1d-tests/gw_induced_mhd_waves/start.log">log</a>]
+    Running..                                 ok        00:11   [<a href="1d-tests/gw_induced_mhd_waves/run.log">log</a>]
+    Validating results..                      ok      
+    Time used:                                        01:49 = 01:38 + 00:11
+
+----------------------------------------------------------------------
+</pre>
+</div> <!-- id="div_details" -->
+<div id="div_summary">
+<h1>Summary</h1>
+<pre>
+### auto-test failed ###
+Failed 1 test(s) out of 158:
+</pre>
+<ul>
+<li><a href="#0d-tests/coala"><code>0d-tests/coala</code></a> <code>(compilation)</code>
+</ul>
+<pre>
+CPU time (including compilation): 06:03:28u 33:07s
+Total wall-clock time:            04:56:51 = 04:46:17 + 08:26
+
+----------------------------------------------------------------------
+The following configuration has been used:
+$config = {
+            'runtime' => {
+                           'mpiexec' => 'mpiexec',
+                           'mpiexec_opts' => '',
+                           'mpiexec_opts2' => ''
+                         },
+            'environment' => {
+                               'MODULE_INFIX' => '_mp_',
+                               'MODULE_SUFFIX' => '_',
+                               'MODULE_PREFIX' => ''
+                             },
+            'makefile' => {
+                            'LD_FFTW2' => '',
+                            'F77' => '$(FC)',
+                            'CFLAGS_FFTW3' => '',
+                            'FC' => 'mpiifx',
+                            'CFLAGS_DOUBLE' => '-DDOUBLE_PRECISION',
+                            'CFLAGS_FFTW2' => '',
+                            'FSTD_2018' => '-std18',
+                            'PPFLAGS' => '-fpp',
+                            'LD_FFTW3' => '',
+                            'FSTD_2003' => '-std03',
+                            'FFLAGS' => '-implicitnone -fp-model=precise -O2',
+                            'FSTD_2008' => '-std08',
+                            'MAKE_VAR1' => '-j',
+                            'CFLAGS' => '-DFUNDERSC=1',
+                            'FSTD_95' => '-std95',
+                            'OMPFFLAGS' => '-qopenmp',
+                            'LDFLAGS' => '-Bdynamic',
+                            'FFLAGS_DOUBLE' => '-r8',
+                            'FFLAGS_FFTW2' => '',
+                            'CC' => 'mpiicx',
+                            'FFLAGS_FFTW3' => '',
+                            'LD_MPI' => ''
+                          }
+          };
+Perl version v5.40.1
+SVN: 46685
+GIT: f5849dd4f7b3d24b441685203d01b5c4f8711507
+----------------------------------------------------------------------
+</pre>
+</div> <!-- id="div_summary" -->
+<div id="div_footer">
+Fri Dec 11 07:26:57 2026
+</div> <!-- id="div_footer" -->
+</div> <!-- id="flex" -->
+</body>
+</html>

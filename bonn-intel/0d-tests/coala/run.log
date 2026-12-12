@@ -1,0 +1,96 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$               
+SVN: -------            v.         (                   ) $Id$               
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 0-D run
+ nxgrid, nygrid, nzgrid=           1           1           1
+ Lx, Ly, Lz=   1.32000000000000        1.32000000000000     
+   1.32000000000000     
+       Vbox=   1.00000000000000     
+ rsnap: read snapshot var.dat in   1.460029743611813E-004  seconds
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490770181103     
+ unit temperature   1.00000000000000     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ initialize_density: no hydro, turned off continuity equation
+ initialize_density: 0-D run, turned off continuity equation
+ diffusion: nothing (i.e. no mass diffusion)
+WARNING:  initialize_density: are rho_const or lnrho_const ok?!
+ inconsistency between the density constants from eos  
+ (rho0 or lnrho0) and the ones from the density module 
+ (rho_const or lnrho_const). It may damage your        
+ simulation if you are using them in different places. 
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ copy_bcs_dust: Copied bcs on first dust species to all others
+ initialize_dustvelocity: dust_chemistry = 
+ nothing                                 
+ recalculated: md0=   1.00000000000000     
+ initialize_dustvelocity: minmax(ad)=  7.186141329931224E-007
+  0.695783699546006     
+ initialize_dustvelocity: no betad calculation for draglaw=epstein_cst.
+WARNING: 
+ get_gamma_etc: gamma, cp, and cv are undefined in noeos.
+The values provided ar
+ e for one-atomic ideal gas. Use at own risk!
+ initialize_dustdensity: ldustcoagulation,ldustcondensation = T F
+ initialize_dustdensity: ldustcoagulation_simplified,ldustcondensation_simplifie
+ d = F F
+ advec_ddensity: plain vanilla scheme
+ dust diffusion: nothing
+[#                                               ]     5%[###                                             ]    10%[######                                          ]    15%[########                                        ]    20%[###########                                     ]    25%[#############                                   ]    30%[################                                ]    35%[##################                              ]    40%[#####################                           ]    45%[#######################                         ]    50%[#########################                       ]    55%[############################                    ]    60%[##############################                  ]    65%[#################################               ]    70%[###################################             ]    75%[######################################          ]    80%[########################################        ]    85%[###########################################     ]    90%[#############################################   ]    95%[################################################]   100%
+ 
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ duu_dt: diagnostics ...
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <       p>, y: <       p>,  z: <       p>
+ duud_dt: SOLVE duud_dt
+Bcs for        udx,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for        udy,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for        udz,  x: <       p>, y: <       p>,  z: <       p>
+ dndmd_dt: SOLVE dnd_dt, dmd_dt, dmi_dt
+Bcs for         nd,  x: <       p>, y: <       p>,  z: <       p>
+ 
+ ---it-------t---------dt-------rhom------rhodm0-----rhodm1-----rhodm2-----rhodm3-----rhodm4-----rhodm5-----rhodm6-----rhodm7-----rhodm8-----rhodm9-----rhodm10----rhodm11----rhodm12----rhodm13----rhodm14----rhodm15----rhodm16----rhodm17----rhodm18----rhodm19-----ud2m1------ud2m2---
+      0  0.000E+00 6.645E+11  1.000E-15  4.428E-19  6.364E-19  9.146E-19  1.314E-18  1.889E-18  2.715E-18  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  1.000E-30  0.000E+00  0.000E+00
+      1  6.645E+11 6.645E+11  1.000E-15  7.263E-22  3.582E-21  7.040E-21  9.623E-21  1.113E-20  1.400E-20  3.614E-20  8.314E-20  1.928E-19  4.625E-19  1.078E-18  2.073E-18  2.453E-18  1.265E-18  2.142E-19  9.101E-21  6.003E-23  2.619E-26  1.000E-30  1.000E-30  0.000E+00  0.000E+00
+ 
+ Simulation finished after            2  time-steps
+ 
+ Writing final snapshot at time t =   1329008177655.85     
+ 
+ Wall clock time [hours] =  1.662E-05 (+/-  8.9722E-14)
+ Wall clock time/timestep/meshpoint [microsec] = 1.496E+04
+ Wall clock time/timestep/meshpoint [microsec] =  29910.95    
+ Wall clock time/timestep/local meshpoint [microsec] =  29910.95    
+ Rhs wall clock time/timestep/local meshpoint [microsec] =  9139.303    
+ Maximum used memory per cpu [MBytes] =    53.062
+ Maximum used memory [MBytes] =       53.062
+ 
+real 0.34
+user 0.06
+sys 0.02

@@ -1,0 +1,232 @@
+Running make '-j' 'FFLAGS_DOUBLE=-r8' 'CFLAGS_DOUBLE=-DDOUBLE_PRECISION' 'LD_MPI=' 'CFLAGS_FFTW3=' 'FFLAGS_FFTW3=' 'LD_FFTW3=' 'CFLAGS_FFTW2=' 'FFLAGS_FFTW2=' 'LD_FFTW2=' 'FC=mpiifx' 'F77=$(FC)' 'FFLAGS=-implicitnone -fp-model=precise -O2' 'OMPFFLAGS=-qopenmp' 'PPFLAGS=-fpp' 'LDFLAGS=-Bdynamic' 'FSTD_95=-std95' 'FSTD_2003=-std03' 'FSTD_2008=-std08' 'FSTD_2018=-std18' 'CC=mpiicx' 'CFLAGS=-DFUNDERSC=1' 'default_to_be'
+MAKING src/Makefile.inc
+precision-check: No such file src/.current-precision -- creating new one at ./src/scripts/precision-check line 36.
+=====  make FROM_PARENT=src/ -f Makefile.src code =====
+make[1]: Entering directory '/export/data1/pencil/bonn-intel/samples/0d-tests/coala/src'
+Compiler: mpiifx
+scripts/mkcparam --dynamic-aux=64 --num-special=1 --rkind-comm=double noascalar.f90 noborder_profiles.f90 nochemistry.f90 nochiral.f90 coala.f90 nocosmicray.f90 nocosmicrayflux.f90 density.f90 deriv.f90 nodetonate.f90 nodriver.f90 dustdensity.f90 dustvelocity.f90 noentropy.f90 noeos.f90 nofixed_point.f90 noforcing.f90 nogravity.f90 nogpu.f90 grid.f90 noheatflux.f90 nohydro.f90 nohyperresi_strict.f90 nohypervisc_strict.f90 noimplicit_diffusion.f90 noimplicit_physics.f90 noinitial_condition.f90 nointerstellar.f90 nolorenz_gauge.f90 nomagnetic.f90 magnetic/nomeanfield.f90 magnetic/nomeanfield_demfdt.f90 mpicomm.f90 noneutraldensity.f90 noneutralvelocity.f90 noNSCBC.f90 noopacity.f90 noparticles.f90 noparticles_adaptation.f90 noparticles_coagulation.f90 noparticles_breakup.f90 noparticles_condensation.f90  noparticles_collisions.f90 noparticles_map.f90 noparticles_density.f90  noparticles_mass.f90 noparticles_number.f90 noparticles_radius.f90 noparticles_potential.f90 noparticles_grad.f90 noparticles_selfgravity.f90 noparticles_sink.f90 noparticles_drag.f90 noparticles_spin.f90 noparticles_stalker.f90 noparticles_lyapunov.f90 noparticles_caustics.f90 noparticles_tetrad.f90 noparticles_stirring.f90 noparticles_diagnos_dv.f90 noparticles_diagnos_state.f90 noparticles_persistence.f90 noparticles_temperature.f90 noparticles_adsorbed.f90 noparticles_surfspec.f90 noparticles_chemistry.f90 nopointmasses.f90 nopoisson.f90 nopolymer.f90 nopower_spectrum.f90 nopython.f90 nopscalar.f90 noradiation.f90 noselfgravity.f90 noSGS_hydro.f90 noshear.f90 noshock.f90 nosignal_handling.f90 nosolid_cells.f90 nostreamlines.f90  notestfield.f90 notestflow.f90 notestscalar.f90 notimeavg.f90 timestep.f90 notraining.f90 noviscosity.f90 cparam.local nospecial.f90
+### ¡¡¡WARNING!!! ###: mu1 multiply declared: in dustdensity.f90 noeos.f90
+make[2]: Entering directory '/export/data1/pencil/bonn-intel/samples/0d-tests/coala/src'
+Compiler: mpiifx
+make[2]: Leaving directory '/export/data1/pencil/bonn-intel/samples/0d-tests/coala/src'
+make -f Makefile.src  start.o run.o start.x run.x
+make[2]: Entering directory '/export/data1/pencil/bonn-intel/samples/0d-tests/coala/src'
+Compiler: mpiifx
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o cparam.o -c cparam.f90
+mpiicx -DFUNDERSC=1 -DDOUBLE_PRECISION    -o syscalls_ansi.o -c syscalls_ansi.c
+mpiicx -DFUNDERSC=1 -DDOUBLE_PRECISION    -o morton_helper.o -c morton_helper.c
+scripts/mkdummyinc -d noeos.f90 -s noeos.f90 -o eos_dummies.inc
+scripts/mkdummyinc -d file_io_common.f90 -s file_io_f95.f90 -o file_io_common.inc
+mpiicx -DFUNDERSC=1 -DDOUBLE_PRECISION    -o shared_mem.o -c shared_mem.c
+mpiicx -DFUNDERSC=1 -DDOUBLE_PRECISION    -o nogsl.o -c nogsl.c
+mpiicx -DFUNDERSC=1 -DDOUBLE_PRECISION    -o nogpu_astaroth_ansi.o -c nogpu_astaroth_ansi.c
+morton_helper.c:1:9: warning: #pragma once in main file [-Wpragma-once-outside-header]
+    1 | #pragma once
+      |         ^
+1 warning generated.
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o cdata.o -c cdata.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8 -c geometrical_types.f90 -o geometrical_types.o
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o quiet.o -c quiet.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18  -o syscalls.o -c syscalls.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o particles_cdata.o -c particles_cdata.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noyinyang.o -c noyinyang.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nogpu.o -c nogpu.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nodebug.o -c nodebug.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nokt_transport.o -c nokt_transport.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noforcing.o -c noforcing.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noweno_transport.o -c noweno_transport.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noSGS_hydro.o -c noSGS_hydro.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o notraining.o -c notraining.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nodriver.o -c nodriver.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nofixed_point.o -c nofixed_point.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noghostfold.o -c noghostfold.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noimplicit_diffusion.o -c noimplicit_diffusion.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std08 -o nolsode_for_chemistry.o -c nolsode_for_chemistry.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noNSCBC.o -c noNSCBC.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nochiral.o -c nochiral.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nocosmicrayflux.o -c nocosmicrayflux.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nodetonate.o -c nodetonate.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noheatflux.o -c noheatflux.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nohyperresi_strict.o -c nohyperresi_strict.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nohypervisc_strict.o -c nohypervisc_strict.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noimplicit_physics.o -c noimplicit_physics.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nointerstellar.o -c nointerstellar.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nolorenz_gauge.o -c nolorenz_gauge.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noneutraldensity.o -c noneutraldensity.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noopacity.o -c noopacity.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noparticles_main.o -c noparticles_main.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nopolymer.o -c nopolymer.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noradiation.o -c noradiation.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noascalar.o -c noascalar.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o notestfield.o -c notestfield.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o notestflow.o -c notestflow.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o notestscalar.o -c notestscalar.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nopower_spectrum.o -c nopower_spectrum.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nopython.o -c nopython.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o notestperturb.o -c notestperturb.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nosignal_handling.o -c nosignal_handling.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nostreamlines.o -c nostreamlines.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nostruct_func.o -c nostruct_func.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nosolid_cells_mpicomm.o -c nosolid_cells_mpicomm.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o magnetic/nomeanfield_demfdt.o -c magnetic/nomeanfield_demfdt.f90
+ar: creating noparticles_main.a
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o general.o -c general.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o magnetic/nomeanfield.o -c magnetic/nomeanfield.f90
+general_f2003.h(133): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!if (ind3==1.and.iproc==120) print*, 'layer,niter,maxval,time,assoc=', layer,niter,maxval(abs(ptr%data4(:,:,ind3,layer-(niter-1)*dim4))),ptr%time,associated(ptr%next)
+------------------------------------------------------------------------------------------------------------------------------------^
+general.f90(5153): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!if (any(abs(sum(dest(:,itd,ipd,:)**2,2)-sum(f(:,i,j,:)**2,2)) > 2.e-14 )) print*, 'i,j=', i,j,maxval(abs(sum(dest(:,itd,ipd,:)**2,2)-sum(f(:,i,j,:)**2,2)))
+------------------------------------------------------------------------------------------------------------------------------------^
+general.f90(5329): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!if (notanumber(source(:,my-len_cut+1:my,1:nghost,j))) print*, 'source(:,my-len_cut+1:my,1:nghost,j): iproc,j=', iproc, iproc_world, j
+------------------------------------------------------------------------------------------------------------------------------------^
+general.f90(5381): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!if (notanumber(source(:,1:nghost,mz-len_cut+1:mz,j))) print*, 'source(:,1:nghost,mz-len_cut+1:mz,j): iproc,j=', iproc, iproc_world, j
+------------------------------------------------------------------------------------------------------------------------------------^
+general.f90(2495): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [FLOAT]
+      IF (X>FLOAT(N)) THEN
+------------^
+general.f90(2505): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [FLOAT]
+      M = 2*((N+INT(SQRT(FLOAT(IACC*N))))/2)
+-------------------------^
+general.f90(5217): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [DATAN2]
+          thphprime(1,itp,jtp) = real(datan2(dble(sprime),dble(zprime)))
+--------------------------------------^
+general.f90(5218): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [DATAN2]
+          thphprime(2,itp,jtp) = real(datan2(dble(yprime),dble(xprime)))
+--------------------------------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8     -o mpicomm.o -c mpicomm.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nosolid_cells.o -c nosolid_cells.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o messages.o -c messages.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noyinyang_mpi.o -c noyinyang_mpi.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o ghost_check.o -c ghost_check.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noborder_profiles.o -c noborder_profiles.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o deriv.o -c deriv.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o file_io_f95.o -c file_io_f95.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o slices_methods.o -c slices_methods.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o shared_variables.o -c shared_variables.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nogravity.o -c nogravity.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nofourier.o -c nofourier.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noshear.o -c noshear.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o debug_io_dist.o -c debug_io_dist.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8 -std18  -c noinitial_condition.f90 -o noinitial_condition.o
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noviscosity.o -c noviscosity.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nocosmicray.o -c nocosmicray.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nopoisson.o -c nopoisson.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o farray_alloc.o -c farray_alloc.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nochemistry.o -c nochemistry.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noshock.o -c noshock.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noneutralvelocity.o -c noneutralvelocity.f90
+slices_methods.f90(12): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!   2026-Oct-09/Kishore: DEPRECATED interface, as it does not distinguish between whether it should be called before or after the timestep
+------------------------------------------------------------------------------------------------------------------------------------^
+slices_methods.f90(18): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!   2026-Oct-09/Kishore: DEPRECATED interface, as it does not distinguish between whether it should be called before or after the timestep
+------------------------------------------------------------------------------------------------------------------------------------^
+deriv.f90(2521): warning #5199: Too many continuation lines
+             ( -14580.0 * f( l1+2:l2+2 , m - 1 , n - 3 , k ))+&
+------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noselfgravity.o -c noselfgravity.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nohdf5_io.o -c nohdf5_io.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o farray.o -c farray.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o global_pushpars.o -c global_pushpars.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o sub.o -c sub.f90
+sub.f90(4294): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+                !Kishore: why the modulo stuff below? This branch is anyway not executed on restarts, and if the user explicitly sets tstart/=0, I'd assume they have a good reason for doing so.
+------------------------------------------------------------------------------------------------------------------------------------^
+sub.f90(5191): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [IABS]
+      aemm=iabs(emm)
+-----------^
+sub.f90(9760): remark #8291: Recommended relationship between field width 'W' and the number of fractional digits 'D' in this edit descriptor is 'W>=D+7'.
+1000  format(1p,e19.12,3(1x,e18.12))
+-----------------------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std08 -o io_dist.o -c io_dist.f90
+io_common.inc(27): warning #5112: Extension to FORTRAN-90: tab formatting
+		             ' nor backup file '//trim(filename)//'.bck[.1] exists')
+^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o diagnostics.o -c diagnostics.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o grid.o -c grid.f90
+diagnostics.f90(751): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+            nlength = flength - 2 - mlength                     ! now biggest possible number of pre-comma digits (-2: comma & sign!)
+------------------------------------------------------------------------------------------------------------------------------------^
+grid.f90(832): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [FLOAT]
+          a=4.0/float(nzgrid)
+----------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o density_methods.o -c density_methods.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nospecial.o -c nospecial.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nopointmasses.o -c nopointmasses.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o notimeavg.o -c notimeavg.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nomagnetic.o -c nomagnetic.f90
+ar: creating magnetic.a
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noeos.o -c noeos.f90
+noeos.f90(599): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+!  07-dec-2024/Kishore: copied from eos_idealgas to eos_idealgas_vapor and modified to be EOS-agnostic. Also reduced duplicated code.
+------------------------------------------------------------------------------------------------------------------------------------^
+noeos.f90(475): warning #6843: A dummy argument with an explicit INTENT(OUT) declaration is not given an explicit value.   [CS2]
+    elemental subroutine get_soundspeed(TT,cs2)
+-------------------------------------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o boundcond.o -c boundcond.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8 -std18  -c initcond.f90 -o initcond.o
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o noentropy.o -c noentropy.f90
+boundcond.f90(1569): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+              ! BCZ_DOC: special for perfect conductor with const alpha and etaT when A considered as B; one-sided for 1st and 2nd derivative in two first inner points
+------------------------------------------------------------------------------------------------------------------------------------^
+boundcond.f90(2182): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+            ! BCZ: special for perfect conductor with const alpha and etaT when A considered as B; one-sided for 1st and 2nd derivative in two first inner points
+------------------------------------------------------------------------------------------------------------------------------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o filter.o -c filter.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o density.o -c density.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nopscalar.o -c nopscalar.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o nohydro.o -c nohydro.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o dustvelocity.o -c dustvelocity.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o diagnostics_methods.o -c diagnostics_methods.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o persist.o -c persist.f90
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o snapshot.o -c snapshot.f90
+snapshot.f90(926): warning #5268: Extension to standard: The text exceeds right hand column allowed on the line.
+          !2026-Nov-12/Kishore: commented out below and restored above to fix power spectra output in the helical-MHDturb sample. Axel, please check.
+------------------------------------------------------------------------------------------------------------------------------------^
+snapshot.f90(236): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [FLOAT]
+              ceiling(float(nxgrid)/isx)+2*nghost, ceiling(float(nygrid)/isy)+2*nghost, ceiling(float(nzgrid)/isz)+2*nghost, &
+----------------------^
+snapshot.f90(236): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [FLOAT]
+              ceiling(float(nxgrid)/isx)+2*nghost, ceiling(float(nygrid)/isy)+2*nghost, ceiling(float(nzgrid)/isz)+2*nghost, &
+-----------------------------------------------------------^
+snapshot.f90(236): warning #8891: Specific names for intrinsic procedures are obsolescent in Fortran 2018.   [FLOAT]
+              ceiling(float(nxgrid)/isx)+2*nghost, ceiling(float(nygrid)/isy)+2*nghost, ceiling(float(nzgrid)/isz)+2*nghost, &
+------------------------------------------------------------------------------------------------^
+mpiifx -implicitnone -fp-model=precise -O2 -I/export/data1/pencil/bonn-intel/lib/Coala/build/mod -r8   -std18 -o coala.o -c coala.f90
+coala.f90(27): error #7002: Error in opening the compiled module file.  Check INCLUDE paths.   [FUNCTIONS_TABFLUX_TABINTFLUX]
+  use functions_tabflux_tabintflux
+------^
+coala.f90(28): error #7002: Error in opening the compiled module file.  Check INCLUDE paths.   [FUNCTIONS_FLUX_INTFLUX]
+  use functions_flux_intflux
+------^
+coala.f90(29): error #7002: Error in opening the compiled module file.  Check INCLUDE paths.   [GQLEG_NODES_WEIGHTS]
+  use GQLeg_nodes_weights, only: GQLeg_nodes,GQLeg_weights
+------^
+coala.f90(30): error #7002: Error in opening the compiled module file.  Check INCLUDE paths.   [POLYNOMIALS_LEGENDRE]
+  use polynomials_legendre, only: compute_mat_coeffs
+------^
+coala.f90(60): error #7002: Error in opening the compiled module file.  Check INCLUDE paths.   [INTERFACE_COALA_COAG]
+   use interface_coala_coag, only: coala_coag_k0
+-------^
+coala.f90(29): error #6580: Name in only-list does not exist or is not accessible.   [GQLEG_NODES]
+  use GQLeg_nodes_weights, only: GQLeg_nodes,GQLeg_weights
+---------------------------------^
+coala.f90(29): error #6580: Name in only-list does not exist or is not accessible.   [GQLEG_WEIGHTS]
+  use GQLeg_nodes_weights, only: GQLeg_nodes,GQLeg_weights
+---------------------------------------------^
+coala.f90(30): error #6580: Name in only-list does not exist or is not accessible.   [COMPUTE_MAT_COEFFS]
+  use polynomials_legendre, only: compute_mat_coeffs
+----------------------------------^
+coala.f90(60): error #6580: Name in only-list does not exist or is not accessible.   [COALA_COAG_K0]
+   use interface_coala_coag, only: coala_coag_k0
+-----------------------------------^
+compilation aborted for coala.f90 (code 1)
+make[2]: *** [Makefile.src:3580: coala.o] Error 1
+make[2]: Leaving directory '/export/data1/pencil/bonn-intel/samples/0d-tests/coala/src'
+make[1]: *** [Makefile.src:3781: code] Error 2
+make[1]: Leaving directory '/export/data1/pencil/bonn-intel/samples/0d-tests/coala/src'
+make: *** [Makefile:25: default_to_be] Error 2
+'make -j FFLAGS_DOUBLE=-r8 CFLAGS_DOUBLE=-DDOUBLE_PRECISION LD_MPI= CFLAGS_FFTW3= FFLAGS_FFTW3= LD_FFTW3= CFLAGS_FFTW2= FFLAGS_FFTW2= LD_FFTW2= FC=mpiifx F77=$(FC) FFLAGS=-implicitnone -fp-model=precise -O2 OMPFFLAGS=-qopenmp PPFLAGS=-fpp LDFLAGS=-Bdynamic FSTD_95=-std95 FSTD_2003=-std03 FSTD_2008=-std08 FSTD_2018=-std18 CC=mpiicx CFLAGS=-DFUNDERSC=1 default_to_be' failed: <Inappropriate ioctl for device> ['\nice -n 15 pc_build --config-files=Intel_MPI-mpiifx ' reported: ]

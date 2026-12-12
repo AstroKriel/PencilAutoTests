@@ -1,0 +1,69 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) no cvsid is given i
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: gravity_r.f90,v    v. 1.1     (2018/08/24 15:48:10) wlyra
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ nxgrid, nygrid, nzgrid=          64          64          64
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490770181103     
+ units_eos: unit_temperature=  4.810888374719019E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.00000000000000     
+   2.76277510079146        3.25000000000000        6.33750000000000     
+  0.400000000000000     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ initialize_gravity: smoothed and flattened 1/r potential
+ diffusion: nothing (i.e. no mass diffusion)
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and ss
+ initialize_energy: nheatc_max,iheatcond=           4 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ heat conduction: nothing
+ resistivity: constant eta
+ Changed iss_run_aver bc to nil: Will time average the boundary of ss
+ Changed iss_run_aver bc to nil: Will time average the boundary of ss
+ Changed iss_run_aver bc to nil: Will time average the boundary of ss
+ Changed iss_run_aver bc to nil: Will time average the boundary of ss
+ Changed iss_run_aver bc to nil: Will time average the boundary of ss
+ Changed iss_run_aver bc to nil: Will time average the boundary of ss
+ gaunoise_vect: variable i=           1
+ gaunoise_vect: variable i=           2
+ gaunoise_vect: variable i=           3
+ init_lnrho: nothing
+ init_lnrho: cs2bot,cs2top=   10.5625000000000        10.5625000000000     
+ init_energy: nothing
+ gaunoise_vect: variable i=           7
+ gaunoise_vect: variable i=           8
+ gaunoise_vect: variable i=           9
+ cs2cool =   0.746228961656089     
+ Maximum used memory per cpu [MBytes] =    60.602
+ Maximum used memory [MBytes] =      458.164
+ 
+ 
+ start.x has completed successfully
+ 
+real 0.39
+user 0.43
+sys 0.27

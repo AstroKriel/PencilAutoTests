@@ -1,0 +1,138 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: start.in,v         v. 1.1     (2020/02/23 20:50:00) xiangyu
+SVN: run.in,v           v. 1.1     (2020/02/23 20:50:00) xiangyu
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: particles_dust.f90 v. 1.1     (2018/08/24 15:48:10) wlyra
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 3-D run
+ nxgrid, nygrid, nzgrid=          16          16          16
+ Lx, Ly, Lz=   5.00000000000000        5.00000000000000     
+   5.00000000000000     
+       Vbox=   125.000000000000     
+ input_persist_forcing:   0.000000000000000E+000  0.000000000000000E+000
+  0.000000000000000E+000
+ input_persist_forcing:   -10.0000000000000     
+ rsnap: read snapshot var.dat in   2.455976791679859E-004  seconds
+ setup_slices: slice_position = p
+ setup_slices: ix_loc,iy_loc,iz_loc, (video files) = 4 4 4                      
+                                                      
+ units_general: unit_velocity=   100000.000000000     
+ units_general: unit_density=  6.771000000000001E-023
+ units_general: unit_length=  3.086000000000000E+018
+ units_general: unit_magnetic=   3.54490770181103     
+ units_eos: unit_temperature=   240.544418735951     
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.00000000000000     
+  -2.15174560339724       0.341000000000000        11.4722834600000     
+   2.00000000000000     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ diffusion: nothing (i.e. no mass diffusion)
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and cs2
+ initialize_shock: prenormalised shock_factor sum=   1.00000000000000     
+ initialize_particles: dust-to-gas ratio eps_dtog=  1.000000000000000E-002
+ initialize_particles: mass per constituent particle mpmat=
+  1.484926127596775E-046
+ initialize_particles: mass per superparticle mp_swarm =  2.525702465798313E-003
+ initialize_particles: number density per superparticle np_swarm=
+  0.000000000000000E+000
+ initialize_particles: mass density per superparticle rhop_swarm=
+  8.276221839927911E-002
+ initialize particles: set minimum collisional time-scale equal to two times the
+  Courant time-step.
+ initialize_particles_map: selected nearest-grid-point for particle-mesh method.
+  
+ initialize_particles_radius: mass per dust grain mpmat=  1.484926127596775E-046
+ pencil_consistency_check: checking pencil case
+ dxxp_dt: Calculate dxxp_dt
+ dxxp_dt: Particles boundary condition bcpx=p      
+ dxxp_dt: Particles boundary condition bcpy=p      
+ dxxp_dt: Particles boundary condition bcpz=p      
+ dxxp_dt: Set rate of change of particle position equal to particle velocity.
+ dvvp_dt: Calculate dvvp_dt
+ particle_gravity: Calculating gravity
+ particle_gravity: No gravity in x-direction.
+ particle_gravity: No gravity in z-direction.
+ particle_gravity: No radial gravity
+ pencil_consistency_check: checking requested pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: performing full pencil check (takes a while)
+ pencil_consistency_check: possible overcalculation... pencil TT1 (   6) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil cc (  20) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil cc1 (  21) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil np ( 118) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil ppvap ( 142) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil rho ( 147) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil rho1 ( 148) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil rhop ( 153) is requested, but does not appear to be required!
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: results are independent of pencil initialization
+ pencil_consistency_check: checking diagnostics pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: performing full pencil check (takes a while)
+ pencil_consistency_check: set lpencil_check_diagnos_opti=T in run.in to report
+ pencil_consistency_check: optimisation possibilities for diagnostics pencils
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: diagnostics are independent of pencil initialization
+ pencil_consistency_check: all tests passed
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ calc_pencils_hydro: upwinding advection term
+ calc_pencils_hydro: max(advec_uu) =  0.000000000000000E+000
+ calc_pencils_energy: max(advec_cs2) =   3.57215232000000     
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for         uy,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for         uz,  x: <       p>, y: <       p>,  z: <       p>
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <       p>, y: <       p>,  z: <       p>
+ dlnrho_dt: max(diffus_diffrho ) =  0.000000000000000E+000
+ dlnrho_dt: max(diffus_diffrho3) =  0.000000000000000E+000
+ dvvp_dt_pencil: calculate dvvp_dt
+ dvvp_dt_pencil: ldraglaw_purestokes= F
+ dvvp_dt: Add drag force; tausp=  0.000000000000000E+000
+ 
+ ---it--------t---------dt-------urms-------umax-------epsK-------rhom-------rho2m-----rhomin-----rhomax----shockmax-----vprms------vpmax-------apm-------ap2m-------apmin------apmax---
+       0  0.000E+00 4.762E-01  0.000E+00  0.000E+00  0.000E+00  4.933E+01  2.433E+03  4.933E+01  4.933E+01  0.000E+00  0.000E+00  0.000E+00  1.000E-23  1.000E-46  1.000E-23  1.000E-23
+      20  9.524E+00 4.762E-01  0.000E+00  0.000E+00  0.000E+00  4.933E+01  2.433E+03  4.933E+01  4.933E+01  0.000E+00  0.000E+00  0.000E+00  3.020E-23  9.121E-46  3.020E-23  3.020E-23
+      40  1.905E+01 4.762E-01  0.000E+00  0.000E+00  0.000E+00  4.933E+01  2.433E+03  4.933E+01  4.933E+01  0.000E+00  0.000E+00  0.000E+00  5.286E-23  2.794E-45  5.286E-23  5.286E-23
+      60  2.857E+01 4.762E-01  0.000E+00  0.000E+00  0.000E+00  4.933E+01  2.433E+03  4.933E+01  4.933E+01  0.000E+00  0.000E+00  0.000E+00  7.551E-23  5.702E-45  7.551E-23  7.551E-23
+      80  3.809E+01 4.762E-01  0.000E+00  0.000E+00  0.000E+00  4.933E+01  2.433E+03  4.933E+01  4.933E+01  0.000E+00  0.000E+00  0.000E+00  9.817E-23  9.637E-45  9.817E-23  9.817E-23
+ 
+ Simulation finished after           81  time-steps
+ 
+ Writing final snapshot at time t =   38.5711460996368     
+ 
+ Wall clock time [hours] =  3.164E-04 (+/-  8.9722E-14)
+ Wall clock time/timestep/(meshpoint+particle) [microsec] = 0.564    
+ Wall clock time/timestep/meshpoint [microsec] =  3.432921    
+ Wall clock time/timestep/local meshpoint [microsec] =  27.46337    
+ Rhs wall clock time/timestep/local meshpoint [microsec] =  7.202212    
+ Maximum used memory per cpu [MBytes] =    56.871
+ Maximum used memory [MBytes] =      419.582
+ 
+real 1.48
+user 5.67
+sys 1.52

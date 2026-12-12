@@ -1,0 +1,130 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$               
+SVN: -------            v.         (                   ) $Id$               
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+WARNING:  register_io: HDF5 files are possibly locked; writing may fail!
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 3-D run
+ nxgrid, nygrid, nzgrid=          32          32          64
+ Lx, Ly, Lz=   6.28318530717959        6.28318530717959     
+   12.5663706143592     
+       Vbox=   496.100426884799     
+WARNING:  input_persist_general_by_label: no persistent value of dt found!
+WARNING:  input_persist_general_by_label: no persistent value of eps_rkf found!
+WARNING:  input_persist_general_by_label: no persistent value of it found!
+ input_persist_forcing: location:   0.000000000000000E+000
+  0.000000000000000E+000  0.000000000000000E+000
+ input_persist_forcing: tsforce:   -10.0000000000000     
+ rsnap: read snapshot var.dat in   3.259464167058468E-003  seconds
+ setup_slices: slice_position = p
+ setup_slices: ix_loc,iy_loc,iz_loc,iz2_loc, (video files) = 4 4 4 67           
+                                                              
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490770181103     
+ units_eos: unit_temperature=  1.202722093679754E-008
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.00000000000000     
+  0.000000000000000E+000   1.00000000000000        1.00000000000000     
+   1.00000000000000     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ diffusion: nothing (i.e. no mass diffusion)
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and cs2
+ resistivity: constant eta
+ Number of passive scalars =            1
+ viscous force: nu*(del2u+graddivu/3+2S.glnrho)
+ pencil-criteria_magnetic: box divided along z dirn
+ initialize_particles: dust-to-gas ratio eps_dtog=  1.000000000000000E-002
+ initialize_particles: mass per constituent particle mpmat=
+  0.000000000000000E+000
+ initialize_particles: mass per superparticle mp_swarm =  1.653668089615996E-004
+ initialize_particles: number density per superparticle np_swarm=
+  0.000000000000000E+000
+ initialize_particles: mass density per superparticle rhop_swarm=
+  2.184533333333333E-002
+ initialize_particles_map: particle_mesh = cic
+ pencil_consistency_check: checking pencil case
+ dxxp_dt: No gravity in z-direction.
+ pencil_consistency_check: checking requested pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: results are independent of pencil initialization
+ pencil_consistency_check: checking diagnostics pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: set lpencil_check_diagnos_opti=T in run.in to report
+ pencil_consistency_check: optimisation possibilities for diagnostics pencils
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: diagnostics are independent of pencil initialization
+ pencil_consistency_check: all tests passed
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ calc_pencils_magnetic_fres: iresistivity=
+ eta-const                               
+                                         
+                                         
+                                         
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for         uy,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for         uz,  x: <       p>, y: <       p>,  z: <       p>
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <       p>, y: <       p>,  z: <       p>
+ daa_dt: SOLVE
+Bcs for         Ax,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for         Ay,  x: <       p>, y: <       p>,  z: <       p>
+Bcs for         Az,  x: <       p>, y: <       p>,  z: <       p>
+ SOLVE dlncc_dt
+Bcs for        cc1,  x: <       p>, y: <       p>,  z: <       p>
+ dlncc_dt: pscalar_diff=  1.000000000000000E-003
+ dxxp_dt: Calculate dxxp_dt
+ dxxp_dt: Particles boundary condition bcpx=p      
+ dxxp_dt: Particles boundary condition bcpy=p      
+ dxxp_dt: Particles boundary condition bcpz=p      
+ dxxp_dt: Set rate of change of particle position equal to gas velocity.
+ 
+ --it-----t--------dt-------umax------urms------brms------jrms------jmax------orms------omax-----vAmax------abm-------abmn------abms------jbm-------oum------mass------bmx-------bmy-------bmz------ccmax------xp2m------yp2m------zp2m---
+    0    0.000  4.00E-02 0.000E+00 0.000E+00 1.349E-03 2.839E-02  8.37E-02 0.000E+00 0.000E+00 4.032E-03 -4.52E-10  1.46E-10 -5.97E-10 -1.25E-07  0.00E+00 496.1004 2.218E-05 1.627E-05 2.512E-05  0.998940 4.872E+01 4.856E+01 2.592E+01
+    2    0.080  4.00E-02 3.501E-02 2.476E-02 1.235E-03 2.542E-02  7.51E-02 7.630E-02 1.079E-01 3.662E-03 -3.54E-10  1.34E-10 -4.88E-10 -1.03E-07  1.89E-03 496.1004 2.144E-05 1.571E-05 2.422E-05  0.998892 4.873E+01 4.856E+01 2.592E+01
+    4    0.160  4.00E-02 6.621E-02 3.495E-02 1.134E-03 2.282E-02  6.76E-02 1.063E-01 2.014E-01 3.324E-03 -2.73E-10  1.23E-10 -3.96E-10 -8.48E-08  3.71E-03 496.1004 2.076E-05 1.517E-05 2.339E-05  0.998936 4.873E+01 4.856E+01 2.592E+01
+    6    0.240  4.00E-02 9.429E-02 4.273E-02 1.043E-03 2.053E-02  6.11E-02 1.328E-01 2.926E-01 3.015E-03 -2.07E-10  1.13E-10 -3.21E-10 -6.95E-08  5.67E-03 496.1004 2.012E-05 1.462E-05 2.258E-05  0.999034 4.873E+01 4.856E+01 2.592E+01
+    8    0.320  4.00E-02 1.073E-01 4.924E-02 9.620E-04 1.852E-02  5.51E-02 1.528E-01 3.340E-01 2.744E-03 -1.53E-10  1.05E-10 -2.58E-10 -5.68E-08  7.51E-03 496.1004 1.951E-05 1.409E-05 2.181E-05  0.999129 4.874E+01 4.856E+01 2.594E+01
+ 
+ Simulation finished after           10  time-steps
+ 
+ Writing final snapshot at time t =  0.400000000000000     
+ 
+ Wall clock time [hours] =  6.709E-04 (+/-  8.9722E-14)
+ Wall clock time/timestep/(meshpoint+particle) [microsec] =  2.53    
+ Wall clock time/timestep/meshpoint [microsec] =  3.685113    
+ Wall clock time/timestep/local meshpoint [microsec] =  3.685113    
+ Rhs wall clock time/timestep/local meshpoint [microsec] =  2.650848    
+ Maximum used memory per cpu [MBytes] =   115.426
+ Maximum used memory [MBytes] =      115.426
+ 
+real 2.71
+user 2.38
+sys 0.07

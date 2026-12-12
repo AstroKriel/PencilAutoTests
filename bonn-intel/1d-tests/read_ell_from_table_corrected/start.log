@@ -1,0 +1,57 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) no cvsid is given i
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ nxgrid, nygrid, nzgrid=          64           1           1
+ units_general: unit_velocity=   100000.000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=  3.090000000000000E+021
+ units_general: unit_magnetic=   1.00000000000000     
+ units_eos: unit_temperature=   1.00000000000000     
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=  8.314472688702992E-003
+   15.0973261961524        173.085260000000        29958.5072292676     
+  8.314472688702992E-003
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ diffusion: nothing (i.e. no mass diffusion)
+WARNING:  initialize_density: are rho_const or lnrho_const ok?!
+ inconsistency between the density constants from eos  
+ (rho0 or lnrho0) and the ones from the density module 
+ (rho_const or lnrho_const). It may damage your        
+ simulation if you are using them in different places. 
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and cs2
+ resistivity: constant eta
+ init_uu: nothing
+ init_lnrho: initlnrho(1) = const_rho
+ init_lnrho: cs2bot,cs2top=   29958.5072292676        29958.5072292676     
+ power_randomphase_hel: k^   2.00000000000000       spectrum: var  i=
+           4
+ Maximum used memory per cpu [MBytes] =    55.742
+ Maximum used memory [MBytes] =       55.742
+ 
+ 
+ start.x has completed successfully
+ 
+real 0.29
+user 0.01
+sys 0.02

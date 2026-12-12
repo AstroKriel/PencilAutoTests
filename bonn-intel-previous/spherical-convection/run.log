@@ -1,0 +1,115 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) no cvsid is given i
+SVN: run.in,v           v. 1.1     (2010-06-29 08:00:04) pkapyla
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 3-D run
+ nxgrid, nygrid, nzgrid=          32          64          32
+ Lx, Ly, Lz=  0.300000000000000        2.61799100000000     
+   1.57080000000000     
+       Vbox=  0.664566757871422     
+ rsnap: read snapshot var.dat in   3.300001844763756E-004  seconds
+ setup_slices: slice_position = p
+ setup_slices: ix_loc,iy_loc,iz_loc, (video files) = 4 4 4                      
+                                                      
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490770181103     
+ units_eos: unit_temperature=  4.810888086065704E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.00000000000000     
+  0.405465208108169        1.00000000000000       0.600000024000001     
+  0.399999975999999     
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ initialize_gravity: kepler x-grav, gravx, sphere_rad=   3.00000000000000     
+  0.000000000000000E+000
+ initialize_gravity: no y-gravity
+ initialize_gravity: no z-gravity
+ diffusion: nothing (i.e. no mass diffusion)
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and ss
+ initialize_energy: nheatc_max,iheatcond=           4 
+ K-profile                               
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ heat conduction: K-profile
+ viscous force: nu*(del2u+graddivu/3+2S.glnrho)
+ bc_ss_flux_x: FbotKbot=   6.12244411663442     
+ bc_ss_flux_x: FbotKbot=   6.12244411663442     
+ bc_ss_flux_x: FbotKbot=   6.12244411663442     
+ bc_ss_flux_x: FbotKbot=   6.12244411663442     
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ bc_ss_flux_x: FbotKbot=   6.12244411663442     
+ calc_pencils_hydro: upwinding advection term
+ calc_pencils_hydro: call gij_etc
+ calc_pencils_hydro: max(advec_uu) =  7.796002594054462E-003
+ calc_pencils_energy: max(advec_cs2) =   15385.6727265343     
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       a>, y: <       s>,  z: <       p>
+Bcs for         uy,  x: <     sfr>, y: <       a>,  z: <       p>
+Bcs for         uz,  x: <     sfr>, y: <     sfr>,  z: <       p>
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <      a2>, y: <       s>,  z: <       p>
+ dlnrho_dt: max(diffus_diffrho ) =  0.000000000000000E+000
+ dlnrho_dt: max(diffus_diffrho3) =  0.000000000000000E+000
+ denergy_dt: SOLVE denergy_dt
+Bcs for         ss,  x: <  c1:Fgs>, y: <       s>,  z: <       p>
+ denergy_dt: lnTT,cs2,cp1=  0.318973136754725       0.917142820457143     
+   1.00000000000000     
+ calc_heatcond_arrays: hcond0=  0.000000000000000E+000
+ calc_heatcond_arrays: lgravz= F
+ calc_heatcond: lhcond_global= F
+ calc_headcond_arrays: "turbulent" entropy diffusion: chi_t=
+  2.500000000000000E-005
+ calc_heatcond: added thdiff
+ 
+ ---it-------t--------dt-------urms------ux2m------uy2m------uz2m------uxuym------uxuzm-----uyuzm------oum-------orms-------umax--------rhom--------ssm---------eem-----tot_ang_mom-
+      0     0.000 2.662E-03 4.966E-05 8.035E-10 8.263E-10 8.368E-10 -5.041E-12  6.076E-12  3.8E-13  1.267E-10  4.898E-03  8.526E-05    0.314283   -0.051889    0.349803 -2.937E-08
+      2     0.005 2.662E-03 3.892E-04 1.500E-07 7.323E-10 7.373E-10 -3.748E-11  1.531E-11  2.9E-13  1.931E-10  4.599E-03  1.890E-03    0.314283   -0.051985    0.349795 -2.937E-08
+      4     0.011 2.662E-03 6.826E-04 4.646E-07 6.441E-10 6.430E-10 -5.443E-11  2.163E-11  2.9E-13  2.415E-10  4.327E-03  3.302E-03    0.314283   -0.052076    0.349788 -2.937E-08
+      6     0.016 2.662E-03 8.876E-04 7.867E-07 5.713E-10 5.685E-10 -6.236E-11  2.483E-11  2.7E-13  2.669E-10  4.079E-03  4.291E-03    0.314283   -0.052162    0.349781 -2.937E-08
+      8     0.021 2.662E-03 1.009E-03 1.017E-06 5.138E-10 5.121E-10 -6.548E-11  2.525E-11  1.4E-13  2.672E-10  3.853E-03  4.875E-03    0.314284   -0.052244    0.349775 -2.937E-08
+     10     0.027 2.662E-03 1.056E-03 1.114E-06 4.671E-10 4.662E-10 -6.654E-11  2.335E-11 -1.4E-13  2.442E-10  3.645E-03  5.086E-03    0.314284   -0.052323    0.349768 -2.937E-08
+     12     0.032 2.662E-03 1.040E-03 1.080E-06 4.282E-10 4.274E-10 -6.758E-11  2.002E-11 -4.4E-13  2.043E-10  3.454E-03  4.963E-03    0.314284   -0.052400    0.349762 -2.937E-08
+     14     0.037 2.662E-03 9.744E-04 9.486E-07 3.963E-10 3.953E-10 -6.976E-11  1.647E-11 -6.3E-13  1.555E-10  3.278E-03  4.553E-03    0.314284   -0.052475    0.349756 -2.937E-08
+     16     0.043 2.662E-03 8.775E-04 7.693E-07 3.696E-10 3.683E-10 -7.325E-11  1.340E-11 -6.5E-13  1.049E-10  3.116E-03  3.912E-03    0.314284   -0.052550    0.349749 -2.937E-08
+     18     0.048 2.662E-03 7.696E-04 5.915E-07 3.463E-10 3.447E-10 -7.766E-11  1.089E-11 -5.3E-13  5.593E-11  2.966E-03  3.099E-03    0.314284   -0.052623    0.349743 -2.937E-08
+     20     0.053 2.662E-03 6.751E-04 4.551E-07 3.254E-10 3.240E-10 -8.238E-11  8.900E-12 -2.9E-13  1.024E-11  2.828E-03  2.165E-03    0.314285   -0.052694    0.349737 -2.937E-08
+ 
+ Simulation finished after           21  time-steps
+ 
+ Writing final snapshot at time t =  5.591023271374344E-002
+ 
+ Wall clock time [hours] =  1.150E-04 (+/-  8.9722E-14)
+ Wall clock time/timestep/meshpoint [microsec] =  1.20    
+ Wall clock time/timestep/meshpoint [microsec] = 0.3008394    
+ Wall clock time/timestep/local meshpoint [microsec] =  1.203357    
+ Rhs wall clock time/timestep/local meshpoint [microsec] = 0.9336464    
+ Maximum used memory per cpu [MBytes] =    56.043
+ Maximum used memory [MBytes] =      218.738
+ 
+real 0.70
+user 1.66
+sys 0.09

@@ -1,0 +1,81 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: start.in,v         v. 1.4     (2012/04/29 10:04:14) dintrans
+SVN: run.in,v           v. 1.5     (2012/05/07 10:00:00) dintrans
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 2-D run
+ nxgrid, nygrid, nzgrid=          64           1          32
+ Lx, Ly, Lz=   2.828420      0.0000000E+00   1.000000    
+       Vbox=   2.828420    
+ rsnap: read snapshot var.dat in   0.000000000000000E+000  seconds
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490780830383     
+ units_eos: unit_temperature=  4.810888023569481E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.000000      0.4054646    
+   1.000000      0.5999997      0.4000000    
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ select_eos_variable: Using lnrho and TT
+ initialize_energy: heat conduction: constant chi.
+ in Boussinesq approximation, viscous force=nu*del2v with nu=   1.000000    
+ viscous force: nu*del2v
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+ calc_pencils_hydro: max(advec_uu) =  6.0369510E-02
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       p>, y: <       p>,  z: <       s>
+Bcs for         uy,  x: <       p>, y: <       p>,  z: <       s>
+Bcs for         uz,  x: <       p>, y: <       p>,  z: <       a>
+ SOLVE dlnTT_dt
+ denergy_dt: TT,cs2=  0.0000000E+00  0.0000000E+00
+Bcs for         TT,  x: <       p>, y: <       p>,  z: <       a>
+ denergy_dt: cs20=  0.0000000E+00
+ denergy_dt: max(diffus_chi ) =   1473.003    
+ denergy_dt: max(diffus_chi3) =  0.0000000E+00
+ 
+ ---it---------t----------dt--------urms--------ekin--------TT2m--------epsK--------divum----
+      0    0.00000E+00 1.70E-04 1.73165E-03 1.49930E-06 0.00000E+00 5.78087E-03  3.44421E-05
+     10    1.69721E-03 1.70E-04 2.55937E-04 3.27520E-08 3.31168E-14 1.92741E-05  1.43393E-10
+     20    3.39443E-03 1.70E-04 1.79456E-04 1.61023E-08 5.61687E-14 4.88527E-06  6.45833E-12
+     30    5.09164E-03 1.70E-04 1.44759E-04 1.04775E-08 7.12958E-14 2.21549E-06  2.08199E-12
+     40    6.78885E-03 1.70E-04 1.23788E-04 7.66174E-09 8.10491E-14 1.23401E-06  1.08338E-12
+     50    8.48607E-03 1.70E-04 1.09707E-04 6.01776E-09 8.78116E-14 7.63334E-07  1.15052E-12
+     60    1.01833E-02 1.70E-04 9.97176E-05 4.97180E-09 9.31139E-14 5.05476E-07  5.76519E-13
+     70    1.18805E-02 1.70E-04 9.23657E-05 4.26572E-09 9.78408E-14 3.52422E-07  3.04617E-14
+     80    1.35777E-02 1.70E-04 8.67936E-05 3.76656E-09 1.02473E-13 2.56391E-07  2.86272E-13
+     90    1.52749E-02 1.70E-04 8.24598E-05 3.39981E-09 1.07253E-13 1.93523E-07  5.25330E-13
+ 
+ Simulation finished after           91  time-steps
+ 
+ Writing final snapshot at time t =  1.544463972095400E-002
+ 
+ Wall clock time [hours] =  1.736E-05 (+/-  2.7778E-08)
+ Wall clock time/timestep/meshpoint [microsec] = 0.335    
+ Wall clock time/timestep/meshpoint [microsec] = 0.3353580    
+ Wall clock time/timestep/local meshpoint [microsec] = 0.3353580    
+ Rhs wall clock time/timestep/local meshpoint [microsec] = 8.3839506E-02
+ Maximum used memory per cpu [MBytes] =    10.949
+ Maximum used memory [MBytes] =       10.949
+ 
+real 0.06
+user 0.06
+sys 0.00

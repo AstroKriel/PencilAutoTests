@@ -1,0 +1,46 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: start.in,v         v. 1.4     (2012/04/29 10:04:14) dintrans
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ nxgrid, nygrid, nzgrid=          64           1          32
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490780830383     
+ units_eos: unit_temperature=  4.810888023569481E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.000000      0.4054652    
+   1.000000      0.6000000      0.4000000    
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ select_eos_variable: Using lnrho and TT
+ heat conduction: nothing
+ init_uu: gaussian noise, ampluu=  1.0000000E-03
+ gaunoise_vect: variable i=           1
+ gaunoise_vect: variable i=           2
+ gaunoise_vect: variable i=           3
+ init_energy: initlnTT(1) = const_TT
+ Maximum used memory per cpu [MBytes] =    10.070
+ Maximum used memory [MBytes] =       10.070
+ 
+ 
+ start.x has completed successfully
+ 
+real 0.01
+user 0.00
+sys 0.00

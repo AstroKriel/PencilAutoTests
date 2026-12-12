@@ -1,0 +1,63 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: start.in,v         v. 1.2     (2024/03/15 11:34:15) brandenb
+ initialize_mpicomm: enabled MPI
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ nxgrid, nygrid, nzgrid=          64          64           1
+ units_general: unit_velocity=   100000.000000000     
+ units_general: unit_density=  1.000000000000000E-018
+ units_general: unit_length=  3.000000000000000E+021
+ units_general: unit_magnetic=  1.000000000000000E-003
+ units_eos: unit_temperature=   1.00000000000000     
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=  3.464363620292914E-002
+   3.76810633768896        1.00000000000000        3.60000000000000     
+  8.314472688702992E-003
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ diffusion: nothing (i.e. no mass diffusion)
+ Note: rho_const or lnrho_const are not used
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and ss
+ initialize_energy: nheatc_max,iheatcond=           4 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ heat conduction: nothing
+ resistivity: constant eta
+ The good ones           0           0          -1
+ The good ones           0           0           1
+ initialize_radiation: ndir =           2
+ init_uu: nothing
+ init_lnrho: nothing
+ init_lnrho: cs2bot,cs2top=   1.00000000000000        1.00000000000000     
+ init_energy: initss(1) = const_TT
+ power_randomphase_hel: k^   2.00000000000000       spectrum: var  i=
+           4
+ Maximum used memory per cpu [MBytes] =    61.289
+ Maximum used memory [MBytes] =       61.289
+ 
+ 
+ start.x has completed successfully
+ 
+real 0.34
+user 0.03
+sys 0.05

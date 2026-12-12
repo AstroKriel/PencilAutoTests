@@ -1,0 +1,115 @@
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$               
+SVN: -------            v.         (                   ) $Id$               
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id$
+SVN: -------            v.         (                   ) $Id
+ The verbose level is ip=          14  (ldebug= F )
+ This is a 3-D run
+ nxgrid, nygrid, nzgrid=          64          64          16
+ Lx, Ly, Lz=   4.000000       4.000000       1.000000    
+       Vbox=   16.00000    
+ rsnap: read snapshot var.dat in   0.000000000000000E+000  seconds
+ setup_slices: slice_position = p
+ setup_slices: ix_loc,iy_loc,iz_loc,iz2_loc, (video files) = 4 4 4 19           
+                                                              
+ units_general: unit_velocity=   1.00000000000000     
+ units_general: unit_density=   1.00000000000000     
+ units_general: unit_length=   1.00000000000000     
+ units_general: unit_magnetic=   3.54490780830383     
+ units_eos: unit_temperature=  4.810888023569481E-009
+ units_eos: cp, lnTT0, cs0, pp0, Rgas=   1.000000      0.4054646    
+   1.000000      0.5999997      0.4000000    
+ alpha_fine =  7.297352564300000E-003
+ sigma_Thomson_cgs =  6.652458732160000E-025
+ initialize_gravity: no x-gravity
+ initialize_gravity: no y-gravity
+ initialize_gravity: constant gravz=  -1.000000    
+ diffusion: nothing (i.e. no mass diffusion)
+ initialize_density: no need to read initial stratification for lanti_shockdiffu
+ sion=F.
+ select_eos_variable: Using lnrho and ss
+ initialize_energy: cs2top,cs2cool,cs2cool2=  0.5833334      0.0000000E+00
+  0.0000000E+00
+ initialize_energy: now set cs2cool=cs2top
+ initialize_energy: Calculated Fbot =   2.4999995E-03
+ initialize_energy: nheatc_max,iheatcond=           4 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ nothing                                 
+ heat conduction: nothing
+WARNING:  initialize_energy: No heat conduction, but hcond0 /= 0!
+ viscous force: nu*del2v
+WARNING:  bc_ss_flux: FtopKtop and FbotKbot may not be correctly set.!
+ pencil_consistency_check: checking pencil case
+ pencil_consistency_check: checking requested pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: performing full pencil check (takes a while)
+ pencil_consistency_check: possible overcalculation... pencil ee (  69) is requested, but does not appear to be required!
+ pencil_consistency_check: possible overcalculation... pencil lnrho ( 118) is requested, but does not appear to be required!
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: results are independent of pencil initialization
+ pencil_consistency_check: checking diagnostics pencils
+ pencil_consistency_check: performing small pencil check
+ pencil_consistency_check: the small pencil check reported no problems
+ pencil_consistency_check: performing full pencil check (takes a while)
+ pencil_consistency_check: set lpencil_check_diagnos_opti=T in run.in to report
+ pencil_consistency_check: optimisation possibilities for diagnostics pencils
+ pencil_consistency_check: checking dependence on pencil initialization
+ pencil_consistency_check: diagnostics are independent of pencil initialization
+ pencil_consistency_check: all tests passed
+ pde: ENTER
+SVN: -------            v.         (                   ) $Id$
+WARNING:  bc_ss_flux: FtopKtop and FbotKbot may not be correctly set.!
+ calc_pencils_hydro: max(advec_uu) =  0.0000000E+00
+ calc_pencils_energy: max(advec_cs2) =   1044.083    
+ duu_dt: SOLVE
+Bcs for         ux,  x: <       p>, y: <       p>,  z: <       s>
+Bcs for         uy,  x: <       p>, y: <       p>,  z: <       s>
+Bcs for         uz,  x: <       p>, y: <       p>,  z: <       a>
+ dlnrho_dt: SOLVE
+Bcs for      lnrho,  x: <       p>, y: <       p>,  z: <      a2>
+ dlnrho_dt: max(diffus_diffrho ) =  0.0000000E+00
+ dlnrho_dt: max(diffus_diffrho3) =  0.0000000E+00
+ denergy_dt: SOLVE denergy_dt
+Bcs for         ss,  x: <       p>, y: <       p>,  z: <   c1:c2>
+ denergy_dt: lnTT,cs2,cp1=  0.7537714       1.416667       1.172839    
+ 
+ ---it------t--------dt--------urms------umax------rhom------ssm-------dtc--------fradtop--------fradbot----
+      0     0.00  1.237E-02   0.00220   0.09133    1.0000  -0.00698  9.99E-01      3.886E-02      4.000E-02
+      5     0.06  1.237E-02   0.00203   0.07856    1.0000  -0.00699  9.99E-01      3.886E-02      4.000E-02
+     10     0.12  1.237E-02   0.00190   0.05491    1.0000  -0.00701  9.99E-01      3.886E-02      4.000E-02
+     15     0.19  1.236E-02   0.00195   0.04537    1.0000  -0.00704  9.99E-01      3.886E-02      4.000E-02
+ 
+ Simulation finished after           16  time-steps
+ 
+ Writing final snapshot at time t =  0.197848903248087     
+ 
+ Wall clock time [hours] =  2.318E-03 (+/-  2.7778E-08)
+ Wall clock time/timestep/meshpoint [microsec] =  7.96    
+ Wall clock time/timestep/meshpoint [microsec] =  7.959083    
+ Wall clock time/timestep/local meshpoint [microsec] =  7.959083    
+ Rhs wall clock time/timestep/local meshpoint [microsec] =  7.515773    
+ Maximum used memory per cpu [MBytes] =    21.359
+ Maximum used memory [MBytes] =       21.359
+ 
+real 8.34
+user 8.33
+sys 0.01
