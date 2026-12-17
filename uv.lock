@@ -14,7 +14,7 @@ wheels = [
 [[package]]
 name = "huginn"
 version = "0.1.0"
-source = { git = "https://github.com/AstroKriel/TerminalInterface.git?rev=e9b10d5617022056075562dc76e07b3fb2d1ac30#e9b10d5617022056075562dc76e07b3fb2d1ac30" }
+source = { git = "https://github.com/AstroKriel/TerminalInterface.git?rev=f0fdfbd84efe207372daf4c6d32b98b4e7a3e9b1#f0fdfbd84efe207372daf4c6d32b98b4e7a3e9b1" }
 dependencies = [
     { name = "rich" },
 ]
@@ -74,8 +74,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "huginn", git = "https://github.com/AstroKriel/TerminalInterface.git?rev=e9b10d5617022056075562dc76e07b3fb2d1ac30" },
-    { name = "ssh-helper", git = "https://github.com/AstroKriel/SSHHelper.git?rev=d21fff69a422613bc7aa4c1a4d50dd7a7ea1918f" },
+    { name = "huginn", git = "https://github.com/AstroKriel/TerminalInterface.git?rev=f0fdfbd84efe207372daf4c6d32b98b4e7a3e9b1" },
+    { name = "ssh-helper", git = "https://github.com/AstroKriel/SSHHelper.git?rev=3cd2e28bf2fb1e95c318fdc91269326a9a168a44" },
 ]
 
 [package.metadata.requires-dev]
@@ -131,7 +131,7 @@ wheels = [
 [[package]]
 name = "ssh-helper"
 version = "0.1.0"
-source = { git = "https://github.com/AstroKriel/SSHHelper.git?rev=d21fff69a422613bc7aa4c1a4d50dd7a7ea1918f#d21fff69a422613bc7aa4c1a4d50dd7a7ea1918f" }
+source = { git = "https://github.com/AstroKriel/SSHHelper.git?rev=3cd2e28bf2fb1e95c318fdc91269326a9a168a44#3cd2e28bf2fb1e95c318fdc91269326a9a168a44" }
 dependencies = [
     { name = "huginn" },
 ]

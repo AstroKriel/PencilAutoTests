@@ -85,8 +85,9 @@ def _create_dir_if_missing(
     if dir_path.is_dir():
         return
     manage_shell.run_fn(
-        description=f"create {dir_path}",
-        fn=lambda: dir_path.mkdir(parents=True),
+        fn=dir_path.mkdir,
+        fn_kwargs={"parents": True},
+        purpose=f"create {dir_path}",
     )
 
 
@@ -103,6 +104,14 @@ def _load_latest_test_report_or_exit(
         manage_log.exit_with_error(f"could not read {latest_test_report_path}: {error}")
 
 
+def _write_text_file(
+    *,
+    file_path: Path,
+    file_text: str,
+) -> None:
+    file_path.write_text(file_text)
+
+
 def _write_versions_file(
     *,
     system_config: system_configs.SystemConfig,
@@ -117,8 +126,12 @@ def _write_versions_file(
     )
     versions_path = system_layout.latest_versions_path
     manage_shell.run_fn(
-        description=f"write {versions_path}",
-        fn=lambda: versions_path.write_text(versions_text),
+        fn=_write_text_file,
+        fn_kwargs={
+            "file_path": versions_path,
+            "file_text": versions_text,
+        },
+        purpose=f"write {versions_path}",
     )
 
 
@@ -136,12 +149,13 @@ def _summarise_test_report(
         test_history_dir=system_layout.test_history_dir,
     )
     manage_shell.run_fn(
-        description=f"write {test_summary_path} and copy it to {latest_test_summary_path}",
-        fn=lambda: test_summaries.write_test_summary_files(
-            test_report=test_report,
-            test_summary_path=test_summary_path,
-            latest_test_summary_path=latest_test_summary_path,
-        ),
+        fn=test_summaries.write_test_summary_files,
+        fn_kwargs={
+            "test_report": test_report,
+            "test_summary_path": test_summary_path,
+            "latest_test_summary_path": latest_test_summary_path,
+        },
+        purpose=f"write {test_summary_path} and copy it to {latest_test_summary_path}",
     )
     num_not_ok_samples = sum(
         1 for _sample_outcome in test_report.sample_outcomes if not _sample_outcome.sample_is_ok
