@@ -368,7 +368,7 @@ _SYSTEM_NAME_ARG = cmd_args.NamedArgument(
     input_value_type=InputValueTypes.SYSTEM_NAME,
     is_required=True,
 )
-_NO_PUBLISH_FLAG = cmd_args.FlagArgument(
+_NO_PUBLISH_ARG = cmd_args.FlagArgument(
     long_arg_name="no-publish",
     description="write the test summary but push nothing to GitHub, e.g. to try out a system",
 )
@@ -391,7 +391,7 @@ COMMAND_LINE_TOOL = manage_cli.CommandLineTool(
                     description=
                     "run the tests if trunk has new commits, then summarise and publish the test report",
                     fn=run_pencil_tests,
-                    args=[_SYSTEM_NAME_ARG, _NO_PUBLISH_FLAG],
+                    args=[_SYSTEM_NAME_ARG, _NO_PUBLISH_ARG],
                 ),
                 manage_cli.Command(
                     name="schedule",
