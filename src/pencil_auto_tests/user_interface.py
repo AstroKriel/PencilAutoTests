@@ -359,7 +359,7 @@ def write_test_summary(
 
 
 ##
-## === COMMAND TABLE
+## === SHARED ARGUMENTS
 ##
 
 _SYSTEM_NAME_ARG = cmd_args.NamedArgument(
@@ -368,66 +368,88 @@ _SYSTEM_NAME_ARG = cmd_args.NamedArgument(
     input_value_type=InputValueTypes.SYSTEM_NAME,
     is_required=True,
 )
-_NO_PUBLISH_FLAG = cmd_args.FlagArgument(
+_NO_PUBLISH_ARG = cmd_args.FlagArgument(
     long_arg_name="no-publish",
     description="write the test summary but push nothing to GitHub, e.g. to try out a system",
+)
+
+##
+## === COMMAND TABLE
+##
+
+## --- RUNNING TESTS
+
+_SETUP_CMD = manage_cli.Command(
+    name="setup",
+    description="check the required tools, create the system directories, and check out trunk",
+    fn=set_up_system,
+    args=[_SYSTEM_NAME_ARG],
+)
+
+_RUN_CMD = manage_cli.Command(
+    name="run",
+    description="run the tests if trunk has new commits, then summarise and publish the test report",
+    fn=run_pencil_tests,
+    args=[_SYSTEM_NAME_ARG, _NO_PUBLISH_ARG],
+)
+
+_SCHEDULE_CMD = manage_cli.Command(
+    name="schedule",
+    description="add cron lines that run the tests nightly and kill test processes left hanging",
+    fn=schedule_pencil_tests,
+    args=[_SYSTEM_NAME_ARG],
+)
+
+## --- PUBLISHING TEST REPORTS
+
+_SETUP_PUBLISHING_CMD = manage_cli.Command(
+    name="setup-publishing",
+    description="create a deploy key, trust GitHub, and make this clone push over SSH with that key",
+    fn=set_up_publishing,
+    args=[],
+)
+
+_PUBLISH_CMD = manage_cli.Command(
+    name="publish",
+    description=
+    "summarise the latest test report, push the summary to main, and replace the folder on gh-pages",
+    fn=publish_latest_test_report,
+    args=[_SYSTEM_NAME_ARG],
+)
+
+_WRITE_TEST_SUMMARY_CMD = manage_cli.Command(
+    name="write-test-summary",
+    description="summarise the latest test report into test_history/<system-name>/ without publishing",
+    fn=write_test_summary,
+    args=[_SYSTEM_NAME_ARG],
+)
+
+## --- GROUPS
+
+_RUNNING_TESTS_GROUP = manage_cli.CommandGroup(
+    title="Running tests",
+    cmds=[
+        _SETUP_CMD,
+        _RUN_CMD,
+        _SCHEDULE_CMD,
+    ],
+)
+
+_PUBLISHING_TEST_REPORTS_GROUP = manage_cli.CommandGroup(
+    title="Publishing test reports",
+    cmds=[
+        _SETUP_PUBLISHING_CMD,
+        _PUBLISH_CMD,
+        _WRITE_TEST_SUMMARY_CMD,
+    ],
 )
 
 COMMAND_LINE_TOOL = manage_cli.CommandLineTool(
     name="pencil_auto_tests",
     description="set up, run, and publish Pencil Code auto-tests",
     cmd_groups=[
-        manage_cli.CommandGroup(
-            title="Running tests",
-            cmds=[
-                manage_cli.Command(
-                    name="setup",
-                    description="check the required tools, create the system directories, and check out trunk",
-                    fn=set_up_system,
-                    args=[_SYSTEM_NAME_ARG],
-                ),
-                manage_cli.Command(
-                    name="run",
-                    description=
-                    "run the tests if trunk has new commits, then summarise and publish the test report",
-                    fn=run_pencil_tests,
-                    args=[_SYSTEM_NAME_ARG, _NO_PUBLISH_FLAG],
-                ),
-                manage_cli.Command(
-                    name="schedule",
-                    description=
-                    "add cron lines that run the tests nightly and kill test processes left hanging",
-                    fn=schedule_pencil_tests,
-                    args=[_SYSTEM_NAME_ARG],
-                ),
-            ],
-        ),
-        manage_cli.CommandGroup(
-            title="Publishing test reports",
-            cmds=[
-                manage_cli.Command(
-                    name="setup-publishing",
-                    description=
-                    "create a deploy key, trust GitHub, and make this clone push over SSH with that key",
-                    fn=set_up_publishing,
-                    args=[],
-                ),
-                manage_cli.Command(
-                    name="publish",
-                    description=
-                    "summarise the latest test report, push the summary to main, and replace the folder on gh-pages",
-                    fn=publish_latest_test_report,
-                    args=[_SYSTEM_NAME_ARG],
-                ),
-                manage_cli.Command(
-                    name="write-test-summary",
-                    description=
-                    "summarise the latest test report into test_history/<system-name>/ without publishing",
-                    fn=write_test_summary,
-                    args=[_SYSTEM_NAME_ARG],
-                ),
-            ],
-        ),
+        _RUNNING_TESTS_GROUP,
+        _PUBLISHING_TEST_REPORTS_GROUP,
     ],
 )
 
